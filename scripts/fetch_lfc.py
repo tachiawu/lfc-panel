@@ -392,31 +392,32 @@ def fetch_from_espn() -> dict[str, Any]:
         })
     standings.sort(key=lambda x: x["rank"])
 
-    # 3) 资讯：优先抓取 Google News 简体中文利物浦资讯，失败时回退 ESPN
-    news: list[dict[str, Any]] = fetch_zh_news()
-    if not news:
-        try:
-            nw_data = http_get_json("https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=364&limit=8")
-            for art in nw_data.get("articles", [])[:6]:
-                title = (art.get("headline") or "").strip()
-                if not title:
-                    continue
-                url = art.get("links", {}).get("web", {}).get("href", "")
-                pub = to_beijing_iso(art.get("published", "")) if art.get("published") else ""
-                news.append({
-                    "tag": "赛前动态",
-                    "title": title,
-                    "url": url,
-                    "published_at": pub,
-                    "source": "ESPN FC（外媒原文）",
-                })
-        except Exception:
-            pass
+    # 3) 资讯：国内定向（懂球帝 / 虎扑 / 网易新闻）最多 4 条 + 国际英文原文固定 2 条
+    zh_news = fetch_zh_news()[:4]
+    en_news: list[dict[str, Any]] = []
+    try:
+        nw_data = http_get_json("https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=364&limit=6")
+        for art in nw_data.get("articles", [])[:2]:
+            title = (art.get("headline") or "").strip()
+            if not title:
+                continue
+            url = art.get("links", {}).get("web", {}).get("href", "")
+            pub = to_beijing_iso(art.get("published", "")) if art.get("published") else ""
+            en_news.append({
+                "tag": "英文原文",
+                "title": title,
+                "url": url,
+                "published_at": pub,
+                "source": "ESPN FC (EN)",
+            })
+    except Exception:
+        pass
+    news: list[dict[str, Any]] = zh_news + en_news
 
     enrich_standings_form(standings, fixtures)
 
     return {
-        "source": "ESPN Soccer API + 中文资讯源（自动抓取）",
+        "source": "ESPN Soccer API + 懂球帝/虎扑/网易 + 英文外媒（自动抓取）",
         "next_match": next_match_obj,
         "fixtures": fixtures,
         "standings": standings,
@@ -433,20 +434,25 @@ def classify_zh_tag(title: str) -> str:
 
 
 def fetch_zh_news() -> list[dict[str, Any]]:
-    url = "https://news.google.com/rss/search?q=%E5%88%A9%E7%89%A9%E6%B5%A6+%E8%8B%B1%E8%B6%85+when:7d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    # 定向检索懂球帝、虎扑、网易新闻的利物浦资讯
+    query = "%E5%88%A9%E7%89%A9%E6%B5%A6+(site:dongqiudi.com+OR+site:hupu.com+OR+site:163.com)+when:14d"
+    url = f"https://news.google.com/rss/search?q={query}&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "T030-LFC-Panel/1.0 (Mozilla/5.0)"})
         with urllib.request.urlopen(req, timeout=15) as resp:
             xml_text = resp.read().decode("utf-8", errors="ignore")
         root = ET.fromstring(xml_text)
         items: list[dict[str, Any]] = []
-        for it in root.findall(".//item")[:8]:
+        for it in root.findall(".//item")[:10]:
             raw_title = (it.findtext("title") or "").strip()
             if not raw_title:
                 continue
             source_name = (it.findtext("source") or "中文体育资讯").strip()
             if " - " in raw_title and raw_title.endswith(source_name):
                 raw_title = raw_title[: -(len(source_name) + 3)].strip()
+            # 过滤非目标站点
+            if any(bad in source_name for bad in ("新华", "新浪", "搜狐", "Sohu", "Sina")):
+                continue
             link = (it.findtext("link") or "").strip()
             pub_raw = (it.findtext("pubDate") or "").strip()
             pub_iso = ""
@@ -465,7 +471,7 @@ def fetch_zh_news() -> list[dict[str, Any]]:
                 "published_at": pub_iso,
                 "source": source_name,
             })
-        return items[:6]
+        return items[:4]
     except Exception:
         return []
 
