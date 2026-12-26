@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T16:20:56+08:00",
-  "source": "ESPN Soccer API + 中文资讯源（自动抓取）",
+  "updated_at": "2026-12-26T16:21:20+08:00",
+  "source": "ESPN Soccer API + 懂球帝/虎扑/网易 + 英文外媒（自动抓取）",
   "team": {
     "name": "Liverpool",
     "name_zh": "利物浦"
@@ -852,45 +852,45 @@
   "news": [
     {
       "tag": "赛前动态",
-      "title": "英超综合：曼城、利物浦双双取胜",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Dbjh1aW9IOXdJLUFZeWlkcm9tQTZNTlB6QkRoTjZKZWd3UFQ1cHRSYzExTl9IdURlUEFydVFHQ0FIZnRHbE85b1l4czQ1Ylk2NWxSRV9OT1NBLVRray1KNjFuekt4eHVFV2dVcGVHSkE3cURtZ21EOV9hTkQ4dms?oc=5",
-      "published_at": "2026-12-21T10:41:23+08:00",
-      "source": "新华网"
+      "title": "[流言板]BBC：维尔茨在利物浦最能跑；伊劳拉希望其他球员增加跑动",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50c1NrTXVTTHhOT0ZQZ3JQOTFCQlpveDRCZTJTLVJoazlEQV95Qk1XVVc3eThsVU42aWt5RG1fNEFmZ2lMU0RUMkFDWQ?oc=5",
+      "published_at": "2026-12-26T15:37:15+08:00",
+      "source": "虎扑体育网"
     },
     {
       "tag": "赛前动态",
-      "title": "FBI战术分析",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vMTVleXlHWTkxVldFMHZCZ0NXTU1Tbi1SMkJrWnpmallZdDRJbk0tS29XeS1NUDdKdTdxME9lZWRpaV9DbjYwRkNPN3UyLUxYempxbjgwU1lLSmw5ck5UVHB2LWtMaDRDR1A1LVN4U185MlU?oc=5",
-      "published_at": "2026-12-26T12:07:28+08:00",
-      "source": "新浪网"
+      "title": "7场0首发！利物浦太子沦为西甲鸡肋，身价直降2000万欧 想走也走不了",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mY0ltTERNd2hsVk5xRnpDTnJBODdRZm9MYk50dXJ6SE5OMGVMUUhiQXZ2VGRKV2lfa28wS2k0bDZYZEVocXRyQVF6cU1EbDdWdkZUN0Jaem0zOGcy?oc=5",
+      "published_at": "2026-12-26T14:25:00+08:00",
+      "source": "网易新闻客户端"
     },
     {
       "tag": "赛前动态",
-      "title": "利物浦直播_英超利物浦直播_利物浦在线观看_24直播网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTVlXU2V1Wi1JS1Ewb1hwbVRhRUJidGVCdWRRYm5kSHBxZUZqSHA2aUdoNVZ5Vl9vWkF3bXlZWm5GRUkyZHotRFJBb2NERUdfcENnRGFOdEVWbFZfZEtsR1FScnNOa3lNOW1iNnBZdVFRelU1QV9LNW9GaTJEUHp1c293?oc=5",
-      "published_at": "2026-12-20T23:31:28+08:00",
-      "source": "爱搞机"
+      "title": "两条新闻一起看",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE52ZHBCY0REb19EUDlYcTZ6TU1nTlNoUlVRMnNwWk9hN3c0UDdGRDdpSEZnSmFPamhUZnA1a3dyczZrdmJTTFFNajU3VG9jZw?oc=5",
+      "published_at": "2026-12-26T14:01:59+08:00",
+      "source": "虎扑体育网"
     },
     {
       "tag": "赛前动态",
-      "title": "英超-加克波双响维尔茨巴尔科拉助攻 利物浦2-1热刺",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56R1dvSmFQeU5wNnB0N3BrVjFBTTNPTGtteW5fYmF5QzZ0R3FSMGZlRUpoT1gtbkxMM0ZDRHh2cWlLTzd1S2l2M3ktcl8ya2ZvZkVmM3hYdTMybTZGbmw1dTFmbUJvUjNDNTB6X3RfdTB6WGJ1WFRUdHI2cjVqTU0?oc=5",
-      "published_at": "2026-12-20T07:10:04+08:00",
-      "source": "Sohu"
+      "title": "左脚右边锋人选",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5PSHVVQkU1dFNXVlRrYzF1NW9EZ0RXY2lLa0Jic09qYk9iS3EyRHFSaGJsd0tUMHgta2V3QVhNeFAtdC1RRFRURHZka3Rxdw?oc=5",
+      "published_at": "2026-12-26T15:14:08+08:00",
+      "source": "虎扑体育网"
     },
     {
-      "tag": "赛前动态",
-      "title": "英超前瞻：利物浦中场组合显现更多选项，热刺两核心球员回归",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93dUo0bzVXWnJqZDhJbjZqU3VsaEFTSUU2UHNud3lpV1hpQ2FUNzZ6aUxzeVBjbFYzU1IyOUlpdUMtclZiMzduX1FISmt2UDJiV3lBRHlqNGI1VTZoWF9PNw?oc=5",
-      "published_at": "2026-12-19T18:20:36+08:00",
-      "source": "企鹅体育"
+      "tag": "英文原文",
+      "title": "Which Premier League players are banned for Boxing Day?",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "published_at": "2026-12-25T15:51:27+08:00",
+      "source": "ESPN FC (EN)"
     },
     {
-      "tag": "赛前动态",
-      "title": "利物浦英超对阵热刺打入130球，仅次于对纽卡的133球",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RM3Q3dVdYYXItSmRWaFV6X09nLWFXSWpDTkJ0TWV0b25kRXVURmRSLU9XWTRCS1dpdlRRLXNPUThENEhlaE15ZWEtWlZ3UWFMWG1wM1J3?oc=5",
-      "published_at": "2026-12-20T03:31:26+08:00",
-      "source": "腾讯新闻"
+      "tag": "英文原文",
+      "title": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+      "published_at": "2026-12-24T16:57:04+08:00",
+      "source": "ESPN FC (EN)"
     }
   ],
   "manual": {
