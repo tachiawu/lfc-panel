@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T16:14:39+08:00",
-  "source": "ESPN Soccer API（免 Key 自动抓取）",
+  "updated_at": "2026-12-26T16:15:19+08:00",
+  "source": "ESPN Soccer API + 中文资讯源（自动抓取）",
   "team": {
     "name": "Liverpool",
     "name_zh": "利物浦"
@@ -389,7 +389,7 @@
       "round": null,
       "kickoff": "2027-01-28T04:00:00+08:00",
       "home_zh": "利物浦",
-      "away_zh": "Lens",
+      "away_zh": "朗斯",
       "venue": "Anfield",
       "status": "scheduled",
       "score": null
@@ -602,7 +602,15 @@
       "gf": 23,
       "ga": 16,
       "gd": 7,
-      "points": 29
+      "points": 29,
+      "form": [
+        "D",
+        "W",
+        "L",
+        "D",
+        "W"
+      ],
+      "last_result": "胜 2-1 托特纳姆热刺"
     },
     {
       "rank": 5,
@@ -843,40 +851,46 @@
   ],
   "news": [
     {
-      "title": "Which Premier League players are banned for Boxing Day?",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-      "published_at": "2026-12-25T15:51:27+08:00",
-      "source": "ESPN FC"
+      "tag": "赛前动态",
+      "title": "英超综合：曼城、利物浦双双取胜",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Dbjh1aW9IOXdJLUFZeWlkcm9tQTZNTlB6QkRoTjZKZWd3UFQ1cHRSYzExTl9IdURlUEFydVFHQ0FIZnRHbE85b1l4czQ1Ylk2NWxSRV9OT1NBLVRray1KNjFuekt4eHVFV2dVcGVHSkE3cURtZ21EOV9hTkQ4dms?oc=5",
+      "published_at": "2026-12-21T10:41:23+08:00",
+      "source": "新华网"
     },
     {
-      "title": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
-      "published_at": "2026-12-24T16:57:04+08:00",
-      "source": "ESPN FC"
+      "tag": "赛前动态",
+      "title": "FBI战术分析",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vMTVleXlHWTkxVldFMHZCZ0NXTU1Tbi1SMkJrWnpmallZdDRJbk0tS29XeS1NUDdKdTdxME9lZWRpaV9DbjYwRkNPN3UyLUxYempxbjgwU1lLSmw5ck5UVHB2LWtMaDRDR1A1LVN4U185MlU?oc=5",
+      "published_at": "2026-12-26T12:07:28+08:00",
+      "source": "新浪网"
     },
     {
-      "title": "Transfer rumors, news: Liverpool eye Camara for January move to bolster midfield",
-      "url": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun",
-      "published_at": "2026-12-24T05:46:14+08:00",
-      "source": "ESPN FC"
+      "tag": "赛前动态",
+      "title": "英超-加克波双响维尔茨巴尔科拉助攻 利物浦2-1热刺",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56R1dvSmFQeU5wNnB0N3BrVjFBTTNPTGtteW5fYmF5QzZ0R3FSMGZlRUpoT1gtbkxMM0ZDRHh2cWlLTzd1S2l2M3ktcl8ya2ZvZkVmM3hYdTMybTZGbmw1dTFmbUJvUjNDNTB6X3RfdTB6WGJ1WFRUdHI2cjVqTU0?oc=5",
+      "published_at": "2026-12-20T07:10:04+08:00",
+      "source": "Sohu"
     },
     {
-      "title": "Iraola wary of Hull's unbeaten home record",
-      "url": "https://www.espn.com/video/clip/_/id/50867295/iraola-wary-hull-unbeaten-home-record",
-      "published_at": "2026-12-24T00:33:12+08:00",
-      "source": "ESPN FC"
+      "tag": "赛前动态",
+      "title": "英超直播_利物浦对布莱顿免费在线观看_英超利物浦实时弹幕互动直播-2265安卓网",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLXBvbWRYN19wSGhzZTFHRUNmdjJtZnFOWERLSlpRQnQ3UFJ2aTNzMFJJYUlFYXdkc1ViSkRRNTJvRFBJRElWdDQyZXpLMWRqRXJCQWdCYnBEQ2hDcVVpVFhPb2hQZWtYVUk5VHNQanVrb2lfNUFUd2hVcUY0ZWQ3Y1ppVQ?oc=5",
+      "published_at": "2026-12-21T08:37:38+08:00",
+      "source": "爱搞机"
     },
     {
-      "title": "Liverpool's Iraola hails Ngumoha impact, sidesteps questions over future",
-      "url": "https://www.espn.com/soccer/story/_/id/50866878/andoni-iraola-rio-ngumoha-liverpool",
-      "published_at": "2026-12-24T00:35:09+08:00",
-      "source": "ESPN FC"
+      "tag": "赛前动态",
+      "title": "英超前瞻：利物浦中场组合显现更多选项，热刺两核心球员回归",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93dUo0bzVXWnJqZDhJbjZqU3VsaEFTSUU2UHNud3lpV1hpQ2FUNzZ6aUxzeVBjbFYzU1IyOUlpdUMtclZiMzduX1FISmt2UDJiV3lBRHlqNGI1VTZoWF9PNw?oc=5",
+      "published_at": "2026-12-19T18:20:36+08:00",
+      "source": "企鹅体育"
     },
     {
-      "title": "January transfer needs for all 20 Premier League teams",
-      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
-      "published_at": "2026-12-22T16:04:04+08:00",
-      "source": "ESPN FC"
+      "tag": "赛前动态",
+      "title": "英超直播_利物浦对布莱顿免费在线观看_英超利物浦实时弹幕互动直播_2265安卓网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41VWdCRzl3a21ZczBHSW1wNDh2S25wWFZ2OGx1QUNJTVhsSDZ1cmtsR1ZqMUZCU09IRFBZb3c1bHZaVDhLZGp0OWNwQy1jUWNiNndBN3lIX0p3NG5hV3A0VjdyV3NRaTV5?oc=5",
+      "published_at": "2026-12-22T14:26:01+08:00",
+      "source": "梅花网"
     }
   ],
   "manual": {
