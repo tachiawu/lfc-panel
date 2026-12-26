@@ -1,0 +1,885 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-26T14:50:52+08:00",
+  "source": "ESPN Soccer API（免 Key 自动抓取）",
+  "team": {
+    "name": "Liverpool",
+    "name_zh": "利物浦"
+  },
+  "next_match": {
+    "competition": "Premier League",
+    "competition_zh": "英超",
+    "round": null,
+    "kickoff": "2026-12-27T01:30:00+08:00",
+    "venue": "The MKM Stadium",
+    "home": {
+      "name": "Hull City",
+      "name_zh": "赫尔城"
+    },
+    "away": {
+      "name": "Liverpool",
+      "name_zh": "利物浦"
+    },
+    "status": "scheduled",
+    "score": null,
+    "watch": {
+      "label": "咪咕视频",
+      "url": "https://www.miguvideo.com/"
+    }
+  },
+  "fixtures": [
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2026-08-23T23:30:00+08:00",
+      "home_zh": "纽卡斯尔联",
+      "away_zh": "利物浦",
+      "venue": "St. James' Park",
+      "status": "finished",
+      "score": {
+        "home": 2,
+        "away": 2
+      }
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2026-08-29T19:30:00+08:00",
+      "home_zh": "利物浦",
+      "away_zh": "诺丁汉森林",
+      "venue": "Anfield",
+      "status": "finished",
+      "score": {
+        "home": 2,
+        "away": 2
+      }
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2026-09-05T03:00:00+08:00",
+      "home_zh": "伊普斯维奇",
+      "away_zh": "利物浦",
+      "venue": "Portman Road",
+      "status": "finished",
+      "score": {
+        "home": 0,
+        "away": 2
+      }
+    },
+    {
+      "competition_zh": "欧冠",
+      "round": null,
+      "kickoff": "2026-09-10T03:00:00+08:00",
+      "home_zh": "利物浦",
+      "away_zh": "马德里竞技",
+      "venue": "Anfield",
+      "status": "finished",
+      "score": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2026-09-12T22:00:00+08:00",
+      "home_zh": "利物浦",
+      "away_zh": "富勒姆",
+      "venue": "Anfield",
+      "status": "finished",
+      "score": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2026-09-20T21:00:00+08:00",
+      "home_zh": "伯恩茅斯",
+      "away_zh": "利物浦",
+      "venue": "Vitality Stadium",
+      "status": "finished",
+      "score": {
+        "home": 0,
+        "away": 1
+      }
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2026-10-11T23:30:00+08:00",
+      "home_zh": "利物浦",
+      "away_zh": "曼城",
+      "venue": "Anfield",
+      "status": "finished",
+      "score": {
+        "home": 0,
+        "away": 3
+      }
+    },
+    {
+      "competition_zh": "欧冠",
+      "round": null,
+      "kickoff": "2026-10-15T00:45:00+08:00",
+      "home_zh": "LASK Linz",
+      "away_zh": "利物浦",
+      "venue": "Raiffeisen Arena (Linz)",
+      "status": "finished",
+      "score": {
+        "home": 3,
+        "away": 6
+      }
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2026-10-17T22:00:00+08:00",
+      "home_zh": "布伦特福德",
+      "away_zh": "利物浦",
+      "venue": "Gtech Community Stadium",
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 2
+      }
+    },
+    {
+      "competition_zh": "欧冠",
+      "round": null,
+      "kickoff": "2026-10-21T03:00:00+08:00",
+      "home_zh": "利物浦",
+      "away_zh": "Villarreal",
+      "venue": "Anfield",
+      "status": "finished",
+      "score": {
+        "home": 4,
+        "away": 3
+      }
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2026-10-25T22:00:00+08:00",
+      "home_zh": "利物浦",
+      "away_zh": "布莱顿",
+      "venue": "Anfield",
+      "status": "finished",
+      "score": {
+        "home": 2,
+        "away": 0
+      }
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2026-11-02T00:30:00+08:00",
+      "home_zh": "利物浦",
+      "away_zh": "阿森纳",
+      "venue": "Anfield",
+      "status": "finished",
+      "score": {
+        "home": 0,
+        "away": 1
+      }
+    },
+    {
+      "competition_zh": "欧冠",
+      "round": null,
+      "kickoff": "2026-11-05T01:45:00+08:00",
+      "home_zh": "Fenerbahce",
+      "away_zh": "利物浦",
+      "venue": "Şükrü Saracoğlu Stadium",
+      "status": "finished",
+      "score": {
+        "home": 3,
+        "away": 2
+      }
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2026-11-08T22:00:00+08:00",
+      "home_zh": "水晶宫",
+      "away_zh": "利物浦",
+      "venue": "Selhurst Park",
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 3
+      }
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2026-11-23T00:30:00+08:00",
+      "home_zh": "利物浦",
+      "away_zh": "曼联",
+      "venue": "Anfield",
+      "status": "finished",
+      "score": {
+        "home": 4,
+        "away": 0
+      }
+    },
+    {
+      "competition_zh": "欧冠",
+      "round": null,
+      "kickoff": "2026-11-26T04:00:00+08:00",
+      "home_zh": "Club Brugge",
+      "away_zh": "利物浦",
+      "venue": "Jan Breydel Stadium",
+      "status": "finished",
+      "score": {
+        "home": 0,
+        "away": 3
+      }
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2026-11-29T20:00:00+08:00",
+      "home_zh": "埃弗顿",
+      "away_zh": "利物浦",
+      "venue": "Hill Dickinson Stadium",
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 1
+      }
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2026-12-03T03:30:00+08:00",
+      "home_zh": "利物浦",
+      "away_zh": "桑德兰",
+      "venue": "Anfield",
+      "status": "finished",
+      "score": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2026-12-05T20:30:00+08:00",
+      "home_zh": "切尔西",
+      "away_zh": "利物浦",
+      "venue": "Stamford Bridge",
+      "status": "finished",
+      "score": {
+        "home": 3,
+        "away": 0
+      }
+    },
+    {
+      "competition_zh": "欧冠",
+      "round": null,
+      "kickoff": "2026-12-10T04:00:00+08:00",
+      "home_zh": "利物浦",
+      "away_zh": "波尔图",
+      "venue": "Anfield",
+      "status": "finished",
+      "score": {
+        "home": 1,
+        "away": 2
+      }
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2026-12-12T23:00:00+08:00",
+      "home_zh": "利物浦",
+      "away_zh": "利兹联",
+      "venue": "Anfield",
+      "status": "finished",
+      "score": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2026-12-20T01:30:00+08:00",
+      "home_zh": "利物浦",
+      "away_zh": "托特纳姆热刺",
+      "venue": "Anfield",
+      "status": "finished",
+      "score": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2026-12-27T01:30:00+08:00",
+      "home_zh": "赫尔城",
+      "away_zh": "利物浦",
+      "venue": "The MKM Stadium",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2026-12-31T04:15:00+08:00",
+      "home_zh": "阿斯顿维拉",
+      "away_zh": "利物浦",
+      "venue": "Villa Park",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2027-01-02T23:00:00+08:00",
+      "home_zh": "利物浦",
+      "away_zh": "考文垂",
+      "venue": "Anfield",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2027-01-06T04:15:00+08:00",
+      "home_zh": "桑德兰",
+      "away_zh": "利物浦",
+      "venue": "Stadium of Light",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2027-01-16T23:00:00+08:00",
+      "home_zh": "利物浦",
+      "away_zh": "水晶宫",
+      "venue": "Anfield",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "competition_zh": "欧冠",
+      "round": null,
+      "kickoff": "2027-01-20T04:00:00+08:00",
+      "home_zh": "国际米兰",
+      "away_zh": "利物浦",
+      "venue": "San Siro",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2027-01-25T00:30:00+08:00",
+      "home_zh": "曼联",
+      "away_zh": "利物浦",
+      "venue": "Old Trafford",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "competition_zh": "欧冠",
+      "round": null,
+      "kickoff": "2027-01-28T04:00:00+08:00",
+      "home_zh": "利物浦",
+      "away_zh": "Lens",
+      "venue": "Anfield",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2027-01-30T20:30:00+08:00",
+      "home_zh": "利物浦",
+      "away_zh": "埃弗顿",
+      "venue": "Anfield",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2027-02-08T00:30:00+08:00",
+      "home_zh": "阿森纳",
+      "away_zh": "利物浦",
+      "venue": "Emirates Stadium",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2027-02-11T03:30:00+08:00",
+      "home_zh": "考文垂",
+      "away_zh": "利物浦",
+      "venue": "Coventry Building Society Arena",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2027-02-21T22:00:00+08:00",
+      "home_zh": "利物浦",
+      "away_zh": "赫尔城",
+      "venue": "Anfield",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2027-02-28T01:30:00+08:00",
+      "home_zh": "托特纳姆热刺",
+      "away_zh": "利物浦",
+      "venue": "Tottenham Hotspur Stadium",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2027-03-04T04:00:00+08:00",
+      "home_zh": "利物浦",
+      "away_zh": "阿斯顿维拉",
+      "venue": "Anfield",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2027-03-13T23:00:00+08:00",
+      "home_zh": "利物浦",
+      "away_zh": "伊普斯维奇",
+      "venue": "Anfield",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2027-03-20T23:00:00+08:00",
+      "home_zh": "富勒姆",
+      "away_zh": "利物浦",
+      "venue": "Craven Cottage",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2027-04-10T22:00:00+08:00",
+      "home_zh": "利物浦",
+      "away_zh": "纽卡斯尔联",
+      "venue": "Anfield",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2027-04-17T22:00:00+08:00",
+      "home_zh": "诺丁汉森林",
+      "away_zh": "利物浦",
+      "venue": "The City Ground",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2027-04-24T22:00:00+08:00",
+      "home_zh": "利兹联",
+      "away_zh": "利物浦",
+      "venue": "Elland Road",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2027-05-01T22:00:00+08:00",
+      "home_zh": "利物浦",
+      "away_zh": "切尔西",
+      "venue": "Anfield",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2027-05-08T22:00:00+08:00",
+      "home_zh": "曼城",
+      "away_zh": "利物浦",
+      "venue": "Etihad Stadium",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2027-05-15T22:00:00+08:00",
+      "home_zh": "利物浦",
+      "away_zh": "布伦特福德",
+      "venue": "Anfield",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2027-05-23T22:00:00+08:00",
+      "home_zh": "布莱顿",
+      "away_zh": "利物浦",
+      "venue": "American Express Stadium",
+      "status": "scheduled",
+      "score": null
+    },
+    {
+      "competition_zh": "英超",
+      "round": null,
+      "kickoff": "2027-05-30T23:00:00+08:00",
+      "home_zh": "利物浦",
+      "away_zh": "伯恩茅斯",
+      "venue": "Anfield",
+      "status": "scheduled",
+      "score": null
+    }
+  ],
+  "standings": [
+    {
+      "rank": 1,
+      "team_zh": "阿森纳",
+      "played": 16,
+      "won": 11,
+      "drawn": 4,
+      "lost": 1,
+      "gf": 28,
+      "ga": 14,
+      "gd": 14,
+      "points": 37
+    },
+    {
+      "rank": 2,
+      "team_zh": "曼城",
+      "played": 16,
+      "won": 9,
+      "drawn": 4,
+      "lost": 3,
+      "gf": 32,
+      "ga": 21,
+      "gd": 11,
+      "points": 31
+    },
+    {
+      "rank": 3,
+      "team_zh": "布莱顿",
+      "played": 16,
+      "won": 9,
+      "drawn": 3,
+      "lost": 4,
+      "gf": 32,
+      "ga": 11,
+      "gd": 21,
+      "points": 30
+    },
+    {
+      "rank": 4,
+      "team_zh": "利物浦",
+      "played": 16,
+      "won": 8,
+      "drawn": 5,
+      "lost": 3,
+      "gf": 23,
+      "ga": 16,
+      "gd": 7,
+      "points": 29
+    },
+    {
+      "rank": 5,
+      "team_zh": "利兹联",
+      "played": 16,
+      "won": 7,
+      "drawn": 6,
+      "lost": 3,
+      "gf": 22,
+      "ga": 12,
+      "gd": 10,
+      "points": 27
+    },
+    {
+      "rank": 6,
+      "team_zh": "布伦特福德",
+      "played": 16,
+      "won": 6,
+      "drawn": 7,
+      "lost": 3,
+      "gf": 29,
+      "ga": 17,
+      "gd": 12,
+      "points": 25
+    },
+    {
+      "rank": 7,
+      "team_zh": "阿斯顿维拉",
+      "played": 16,
+      "won": 6,
+      "drawn": 7,
+      "lost": 3,
+      "gf": 29,
+      "ga": 23,
+      "gd": 6,
+      "points": 25
+    },
+    {
+      "rank": 8,
+      "team_zh": "纽卡斯尔联",
+      "played": 16,
+      "won": 7,
+      "drawn": 4,
+      "lost": 5,
+      "gf": 25,
+      "ga": 21,
+      "gd": 4,
+      "points": 25
+    },
+    {
+      "rank": 9,
+      "team_zh": "赫尔城",
+      "played": 16,
+      "won": 6,
+      "drawn": 6,
+      "lost": 4,
+      "gf": 22,
+      "ga": 16,
+      "gd": 6,
+      "points": 24
+    },
+    {
+      "rank": 10,
+      "team_zh": "切尔西",
+      "played": 16,
+      "won": 7,
+      "drawn": 2,
+      "lost": 7,
+      "gf": 30,
+      "ga": 29,
+      "gd": 1,
+      "points": 23
+    },
+    {
+      "rank": 11,
+      "team_zh": "伯恩茅斯",
+      "played": 16,
+      "won": 6,
+      "drawn": 5,
+      "lost": 5,
+      "gf": 22,
+      "ga": 22,
+      "gd": 0,
+      "points": 23
+    },
+    {
+      "rank": 12,
+      "team_zh": "托特纳姆热刺",
+      "played": 16,
+      "won": 5,
+      "drawn": 5,
+      "lost": 6,
+      "gf": 17,
+      "ga": 17,
+      "gd": 0,
+      "points": 20
+    },
+    {
+      "rank": 13,
+      "team_zh": "诺丁汉森林",
+      "played": 16,
+      "won": 4,
+      "drawn": 6,
+      "lost": 6,
+      "gf": 17,
+      "ga": 21,
+      "gd": -4,
+      "points": 18
+    },
+    {
+      "rank": 14,
+      "team_zh": "埃弗顿",
+      "played": 16,
+      "won": 4,
+      "drawn": 6,
+      "lost": 6,
+      "gf": 18,
+      "ga": 23,
+      "gd": -5,
+      "points": 18
+    },
+    {
+      "rank": 15,
+      "team_zh": "考文垂",
+      "played": 16,
+      "won": 5,
+      "drawn": 1,
+      "lost": 10,
+      "gf": 17,
+      "ga": 34,
+      "gd": -17,
+      "points": 16
+    },
+    {
+      "rank": 16,
+      "team_zh": "桑德兰",
+      "played": 16,
+      "won": 3,
+      "drawn": 5,
+      "lost": 8,
+      "gf": 14,
+      "ga": 25,
+      "gd": -11,
+      "points": 14
+    },
+    {
+      "rank": 17,
+      "team_zh": "富勒姆",
+      "played": 16,
+      "won": 2,
+      "drawn": 7,
+      "lost": 7,
+      "gf": 15,
+      "ga": 23,
+      "gd": -8,
+      "points": 13
+    },
+    {
+      "rank": 18,
+      "team_zh": "水晶宫",
+      "played": 16,
+      "won": 3,
+      "drawn": 3,
+      "lost": 10,
+      "gf": 22,
+      "ga": 38,
+      "gd": -16,
+      "points": 12
+    },
+    {
+      "rank": 19,
+      "team_zh": "伊普斯维奇",
+      "played": 16,
+      "won": 3,
+      "drawn": 3,
+      "lost": 10,
+      "gf": 18,
+      "ga": 35,
+      "gd": -17,
+      "points": 12
+    },
+    {
+      "rank": 20,
+      "team_zh": "曼联",
+      "played": 16,
+      "won": 2,
+      "drawn": 5,
+      "lost": 9,
+      "gf": 21,
+      "ga": 35,
+      "gd": -14,
+      "points": 11
+    }
+  ],
+  "injuries": [
+    {
+      "expected_return": null,
+      "note_zh": "累计五黄停赛",
+      "player": "Ronald Araújo",
+      "player_zh": "阿劳霍",
+      "status": "suspended"
+    },
+    {
+      "expected_return": null,
+      "note_zh": "缺阵",
+      "player": "Ryan Gravenberch",
+      "player_zh": "赫拉芬贝赫",
+      "status": "injured"
+    },
+    {
+      "expected_return": null,
+      "note_zh": "缺阵",
+      "player": "Wataru Endo",
+      "player_zh": "远藤航",
+      "status": "injured"
+    },
+    {
+      "expected_return": null,
+      "note_zh": "长期伤号",
+      "player": "Hugo Ekitike",
+      "player_zh": "埃基蒂克",
+      "status": "injured"
+    },
+    {
+      "expected_return": null,
+      "note_zh": "长期伤号",
+      "player": "Conor Bradley",
+      "player_zh": "布拉德利",
+      "status": "injured"
+    },
+    {
+      "expected_return": null,
+      "note_zh": "长期伤号",
+      "player": "Giovanni Leoni",
+      "player_zh": "莱昂尼",
+      "status": "injured"
+    }
+  ],
+  "news": [
+    {
+      "title": "Which Premier League players are banned for Boxing Day?",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "published_at": "2026-12-25T15:51:27+08:00",
+      "source": "ESPN FC"
+    },
+    {
+      "title": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+      "published_at": "2026-12-24T16:57:04+08:00",
+      "source": "ESPN FC"
+    },
+    {
+      "title": "Transfer rumors, news: Liverpool eye Camara for January move to bolster midfield",
+      "url": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun",
+      "published_at": "2026-12-24T05:46:14+08:00",
+      "source": "ESPN FC"
+    },
+    {
+      "title": "Iraola wary of Hull's unbeaten home record",
+      "url": "https://www.espn.com/video/clip/_/id/50867295/iraola-wary-hull-unbeaten-home-record",
+      "published_at": "2026-12-24T00:33:12+08:00",
+      "source": "ESPN FC"
+    },
+    {
+      "title": "Liverpool's Iraola hails Ngumoha impact, sidesteps questions over future",
+      "url": "https://www.espn.com/soccer/story/_/id/50866878/andoni-iraola-rio-ngumoha-liverpool",
+      "published_at": "2026-12-24T00:35:09+08:00",
+      "source": "ESPN FC"
+    },
+    {
+      "title": "January transfer needs for all 20 Premier League teams",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+      "published_at": "2026-12-22T16:04:04+08:00",
+      "source": "ESPN FC"
+    }
+  ],
+  "manual": {
+    "note": "抓取脚本不得覆盖 manual 内的字段；伤停/资讯无结构化源时放这里手动维护，面板合并渲染。"
+  }
+}

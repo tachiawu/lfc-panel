@@ -1,0 +1,40 @@
+name: Update LFC Status
+
+on:
+  workflow_dispatch:
+  schedule:
+    # 非比赛日：每天北京时间 09:00、21:00（UTC 01:00、13:00）
+    - cron: '0 1,13 * * *'
+
+permissions:
+  contents: write
+
+jobs:
+  update-status:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch latest LFC status
+        env:
+          FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
+        run: |
+          python scripts/fetch_lfc.py --output lfc-status.json
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add lfc-status.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: update lfc-status.json ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git push
+          fi
