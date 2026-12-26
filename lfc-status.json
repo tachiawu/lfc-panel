@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T16:15:19+08:00",
+  "updated_at": "2026-12-26T16:20:56+08:00",
   "source": "ESPN Soccer API + 中文资讯源（自动抓取）",
   "team": {
     "name": "Liverpool",
@@ -866,17 +866,17 @@
     },
     {
       "tag": "赛前动态",
+      "title": "利物浦直播_英超利物浦直播_利物浦在线观看_24直播网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTVlXU2V1Wi1JS1Ewb1hwbVRhRUJidGVCdWRRYm5kSHBxZUZqSHA2aUdoNVZ5Vl9vWkF3bXlZWm5GRUkyZHotRFJBb2NERUdfcENnRGFOdEVWbFZfZEtsR1FScnNOa3lNOW1iNnBZdVFRelU1QV9LNW9GaTJEUHp1c293?oc=5",
+      "published_at": "2026-12-20T23:31:28+08:00",
+      "source": "爱搞机"
+    },
+    {
+      "tag": "赛前动态",
       "title": "英超-加克波双响维尔茨巴尔科拉助攻 利物浦2-1热刺",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56R1dvSmFQeU5wNnB0N3BrVjFBTTNPTGtteW5fYmF5QzZ0R3FSMGZlRUpoT1gtbkxMM0ZDRHh2cWlLTzd1S2l2M3ktcl8ya2ZvZkVmM3hYdTMybTZGbmw1dTFmbUJvUjNDNTB6X3RfdTB6WGJ1WFRUdHI2cjVqTU0?oc=5",
       "published_at": "2026-12-20T07:10:04+08:00",
       "source": "Sohu"
-    },
-    {
-      "tag": "赛前动态",
-      "title": "英超直播_利物浦对布莱顿免费在线观看_英超利物浦实时弹幕互动直播-2265安卓网",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLXBvbWRYN19wSGhzZTFHRUNmdjJtZnFOWERLSlpRQnQ3UFJ2aTNzMFJJYUlFYXdkc1ViSkRRNTJvRFBJRElWdDQyZXpLMWRqRXJCQWdCYnBEQ2hDcVVpVFhPb2hQZWtYVUk5VHNQanVrb2lfNUFUd2hVcUY0ZWQ3Y1ppVQ?oc=5",
-      "published_at": "2026-12-21T08:37:38+08:00",
-      "source": "爱搞机"
     },
     {
       "tag": "赛前动态",
@@ -887,10 +887,10 @@
     },
     {
       "tag": "赛前动态",
-      "title": "英超直播_利物浦对布莱顿免费在线观看_英超利物浦实时弹幕互动直播_2265安卓网",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41VWdCRzl3a21ZczBHSW1wNDh2S25wWFZ2OGx1QUNJTVhsSDZ1cmtsR1ZqMUZCU09IRFBZb3c1bHZaVDhLZGp0OWNwQy1jUWNiNndBN3lIX0p3NG5hV3A0VjdyV3NRaTV5?oc=5",
-      "published_at": "2026-12-22T14:26:01+08:00",
-      "source": "梅花网"
+      "title": "利物浦英超对阵热刺打入130球，仅次于对纽卡的133球",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RM3Q3dVdYYXItSmRWaFV6X09nLWFXSWpDTkJ0TWV0b25kRXVURmRSLU9XWTRCS1dpdlRRLXNPUThENEhlaE15ZWEtWlZ3UWFMWG1wM1J3?oc=5",
+      "published_at": "2026-12-20T03:31:26+08:00",
+      "source": "腾讯新闻"
     }
   ],
   "manual": {
