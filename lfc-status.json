@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T16:21:20+08:00",
+  "updated_at": "2026-12-27T01:55:27+08:00",
   "source": "ESPN Soccer API + 懂球帝/虎扑/网易 + 英文外媒（自动抓取）",
   "team": {
     "name": "Liverpool",
@@ -20,8 +20,11 @@
       "name": "Liverpool",
       "name_zh": "利物浦"
     },
-    "status": "scheduled",
-    "score": null,
+    "status": "live",
+    "score": {
+      "home": 0,
+      "away": 0
+    },
     "watch": {
       "label": "咪咕视频",
       "url": "https://www.miguvideo.com/"
@@ -321,8 +324,11 @@
       "home_zh": "赫尔城",
       "away_zh": "利物浦",
       "venue": "The MKM Stadium",
-      "status": "scheduled",
-      "score": null
+      "status": "live",
+      "score": {
+        "home": 0,
+        "away": 0
+      }
     },
     {
       "competition_zh": "英超",
@@ -570,6 +576,18 @@
     },
     {
       "rank": 2,
+      "team_zh": "布莱顿",
+      "played": 17,
+      "won": 10,
+      "drawn": 3,
+      "lost": 4,
+      "gf": 36,
+      "ga": 11,
+      "gd": 25,
+      "points": 33
+    },
+    {
+      "rank": 3,
       "team_zh": "曼城",
       "played": 16,
       "won": 9,
@@ -579,18 +597,6 @@
       "ga": 21,
       "gd": 11,
       "points": 31
-    },
-    {
-      "rank": 3,
-      "team_zh": "布莱顿",
-      "played": 16,
-      "won": 9,
-      "drawn": 3,
-      "lost": 4,
-      "gf": 32,
-      "ga": 11,
-      "gd": 21,
-      "points": 30
     },
     {
       "rank": 4,
@@ -614,39 +620,39 @@
     },
     {
       "rank": 5,
-      "team_zh": "利兹联",
-      "played": 16,
+      "team_zh": "阿斯顿维拉",
+      "played": 17,
       "won": 7,
-      "drawn": 6,
+      "drawn": 7,
       "lost": 3,
-      "gf": 22,
-      "ga": 12,
-      "gd": 10,
-      "points": 27
+      "gf": 31,
+      "ga": 23,
+      "gd": 8,
+      "points": 28
     },
     {
       "rank": 6,
+      "team_zh": "利兹联",
+      "played": 17,
+      "won": 7,
+      "drawn": 6,
+      "lost": 4,
+      "gf": 22,
+      "ga": 14,
+      "gd": 8,
+      "points": 27
+    },
+    {
+      "rank": 7,
       "team_zh": "布伦特福德",
-      "played": 16,
+      "played": 17,
       "won": 6,
-      "drawn": 7,
+      "drawn": 8,
       "lost": 3,
       "gf": 29,
       "ga": 17,
       "gd": 12,
-      "points": 25
-    },
-    {
-      "rank": 7,
-      "team_zh": "阿斯顿维拉",
-      "played": 16,
-      "won": 6,
-      "drawn": 7,
-      "lost": 3,
-      "gf": 29,
-      "ga": 23,
-      "gd": 6,
-      "points": 25
+      "points": 26
     },
     {
       "rank": 8,
@@ -686,27 +692,27 @@
     },
     {
       "rank": 11,
-      "team_zh": "伯恩茅斯",
-      "played": 16,
+      "team_zh": "托特纳姆热刺",
+      "played": 17,
       "won": 6,
       "drawn": 5,
-      "lost": 5,
-      "gf": 22,
-      "ga": 22,
-      "gd": 0,
+      "lost": 6,
+      "gf": 18,
+      "ga": 17,
+      "gd": 1,
       "points": 23
     },
     {
       "rank": 12,
-      "team_zh": "托特纳姆热刺",
-      "played": 16,
-      "won": 5,
+      "team_zh": "伯恩茅斯",
+      "played": 17,
+      "won": 6,
       "drawn": 5,
       "lost": 6,
-      "gf": 17,
-      "ga": 17,
-      "gd": 0,
-      "points": 20
+      "gf": 22,
+      "ga": 23,
+      "gd": -1,
+      "points": 23
     },
     {
       "rank": 13,
@@ -723,17 +729,29 @@
     {
       "rank": 14,
       "team_zh": "埃弗顿",
-      "played": 16,
+      "played": 17,
       "won": 4,
       "drawn": 6,
-      "lost": 6,
+      "lost": 7,
       "gf": 18,
-      "ga": 23,
-      "gd": -5,
+      "ga": 25,
+      "gd": -7,
       "points": 18
     },
     {
       "rank": 15,
+      "team_zh": "桑德兰",
+      "played": 17,
+      "won": 4,
+      "drawn": 5,
+      "lost": 8,
+      "gf": 16,
+      "ga": 25,
+      "gd": -9,
+      "points": 17
+    },
+    {
+      "rank": 16,
       "team_zh": "考文垂",
       "played": 16,
       "won": 5,
@@ -745,31 +763,31 @@
       "points": 16
     },
     {
-      "rank": 16,
-      "team_zh": "桑德兰",
-      "played": 16,
-      "won": 3,
-      "drawn": 5,
-      "lost": 8,
-      "gf": 14,
-      "ga": 25,
-      "gd": -11,
-      "points": 14
-    },
-    {
       "rank": 17,
       "team_zh": "富勒姆",
-      "played": 16,
+      "played": 17,
       "won": 2,
       "drawn": 7,
-      "lost": 7,
+      "lost": 8,
       "gf": 15,
-      "ga": 23,
-      "gd": -8,
+      "ga": 27,
+      "gd": -12,
       "points": 13
     },
     {
       "rank": 18,
+      "team_zh": "伊普斯维奇",
+      "played": 17,
+      "won": 3,
+      "drawn": 4,
+      "lost": 10,
+      "gf": 18,
+      "ga": 35,
+      "gd": -17,
+      "points": 13
+    },
+    {
+      "rank": 19,
       "team_zh": "水晶宫",
       "played": 16,
       "won": 3,
@@ -778,18 +796,6 @@
       "gf": 22,
       "ga": 38,
       "gd": -16,
-      "points": 12
-    },
-    {
-      "rank": 19,
-      "team_zh": "伊普斯维奇",
-      "played": 16,
-      "won": 3,
-      "drawn": 3,
-      "lost": 10,
-      "gf": 18,
-      "ga": 35,
-      "gd": -17,
       "points": 12
     },
     {
@@ -851,45 +857,45 @@
   ],
   "news": [
     {
-      "tag": "赛前动态",
-      "title": "[流言板]BBC：维尔茨在利物浦最能跑；伊劳拉希望其他球员增加跑动",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50c1NrTXVTTHhOT0ZQZ3JQOTFCQlpveDRCZTJTLVJoazlEQV95Qk1XVVc3eThsVU42aWt5RG1fNEFmZ2lMU0RUMkFDWQ?oc=5",
-      "published_at": "2026-12-26T15:37:15+08:00",
+      "tag": "官方公告",
+      "title": "[流言板]利物浦官方确认巴尔科拉、加克波缺席，记者：两人身体有恙",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zSjNHdVNmM0IxSndIMzlRTWU1bjBYS2VfZnNXTGdjZkFwQ29wMWNHMzMtNm5BYjNVYVZhbXNSZ2xZQ21sMDB1c3MzZw?oc=5",
+      "published_at": "2026-12-27T00:39:54+08:00",
       "source": "虎扑体育网"
     },
     {
       "tag": "赛前动态",
-      "title": "7场0首发！利物浦太子沦为西甲鸡肋，身价直降2000万欧 想走也走不了",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mY0ltTERNd2hsVk5xRnpDTnJBODdRZm9MYk50dXJ6SE5OMGVMUUhiQXZ2VGRKV2lfa28wS2k0bDZYZEVocXRyQVF6cU1EbDdWdkZUN0Jaem0zOGcy?oc=5",
-      "published_at": "2026-12-26T14:25:00+08:00",
-      "source": "网易新闻客户端"
-    },
-    {
-      "tag": "赛前动态",
-      "title": "两条新闻一起看",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE52ZHBCY0REb19EUDlYcTZ6TU1nTlNoUlVRMnNwWk9hN3c0UDdGRDdpSEZnSmFPamhUZnA1a3dyczZrdmJTTFFNajU3VG9jZw?oc=5",
-      "published_at": "2026-12-26T14:01:59+08:00",
+      "title": "[流言板]卡拉格：利物浦替补席令人担忧，若客场能拿到3分就很了不起",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE00Zl9sWVlVU19LZ04yVWkybjE3NDVEUGQtdWFYYnhONUV0T2d2d3dfd1gtYzRrbTJPSERrWHdJV3BHVGs3ZHY1Q0Rxc0NkQQ?oc=5",
+      "published_at": "2026-12-27T01:19:02+08:00",
       "source": "虎扑体育网"
     },
     {
       "tag": "赛前动态",
-      "title": "左脚右边锋人选",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5PSHVVQkU1dFNXVlRrYzF1NW9EZ0RXY2lLa0Jic09qYk9iS3EyRHFSaGJsd0tUMHgta2V3QVhNeFAtdC1RRFRURHZka3Rxdw?oc=5",
-      "published_at": "2026-12-26T15:14:08+08:00",
+      "title": "[流言板]卡拉格：利物浦替补席令人担忧，若客场能拿到3分就很了不起",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBOXzlNcWVqUzFGT05EU2ZlR3NBa2pzanRXTEpfa01temt1Mld1ZzJnbDJjeTh2S3pCTmt5aUJWdEZUOVlvWkQ5X1EyQy1WQQ?oc=5",
+      "published_at": "2026-12-27T01:19:04+08:00",
+      "source": "虎扑体育网"
+    },
+    {
+      "tag": "赛前动态",
+      "title": "[流言板]剑南春首发-赫尔城vs利物浦：恩古莫哈索博首发，维尔茨替补",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpbzh5Ql9WaFhMV1NHdmY4SlAzeDBabl9MZWtlTjhvb1p2ZmN3X085bkVOQlk5ZFdCQm1OY3FwbldLajJydm41ZEl5eU5Odw?oc=5",
+      "published_at": "2026-12-27T00:25:57+08:00",
       "source": "虎扑体育网"
     },
     {
       "tag": "英文原文",
-      "title": "Which Premier League players are banned for Boxing Day?",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-      "published_at": "2026-12-25T15:51:27+08:00",
+      "title": "Hull City vs. Liverpool LIVE: Premier League score, updates and commentary",
+      "url": "https://www.espn.com/soccer/story/_/id/50884644/hull-liverpool-live-premier-league-updates",
+      "published_at": "2026-12-27T01:28:59+08:00",
       "source": "ESPN FC (EN)"
     },
     {
       "tag": "英文原文",
-      "title": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
-      "published_at": "2026-12-24T16:57:04+08:00",
+      "title": "Transfer rumors, news: Liverpool make move for Barcelona's Alejandro Balde",
+      "url": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
+      "published_at": "2026-12-26T22:16:42+08:00",
       "source": "ESPN FC (EN)"
     }
   ],
