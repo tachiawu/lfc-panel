@@ -21,7 +21,9 @@ import os
 import sys
 import urllib.error
 import urllib.request
+import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from typing import Any
 
@@ -107,6 +109,8 @@ TEAM_ZH: dict[str, str] = {
     "RB Leipzig": "RB莱比锡",
     "AS Monaco": "摩纳哥",
     "Lille": "里尔",
+    "Lens": "朗斯",
+    "RC Lens": "朗斯",
     "Bologna": "博洛尼亚",
     "Girona": "赫罗纳",
     "Atalanta": "亚特兰大",
@@ -388,32 +392,117 @@ def fetch_from_espn() -> dict[str, Any]:
         })
     standings.sort(key=lambda x: x["rank"])
 
-    # 3) 资讯（ESPN 利物浦相关）
-    news: list[dict[str, Any]] = []
-    try:
-        nw_data = http_get_json("https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=364&limit=8")
-        for art in nw_data.get("articles", [])[:6]:
-            title = (art.get("headline") or "").strip()
-            if not title:
-                continue
-            url = art.get("links", {}).get("web", {}).get("href", "")
-            pub = to_beijing_iso(art.get("published", "")) if art.get("published") else ""
-            news.append({
-                "title": title,
-                "url": url,
-                "published_at": pub,
-                "source": "ESPN FC",
-            })
-    except Exception:
-        pass
+    # 3) 资讯：优先抓取 Google News 简体中文利物浦资讯，失败时回退 ESPN
+    news: list[dict[str, Any]] = fetch_zh_news()
+    if not news:
+        try:
+            nw_data = http_get_json("https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/news?team=364&limit=8")
+            for art in nw_data.get("articles", [])[:6]:
+                title = (art.get("headline") or "").strip()
+                if not title:
+                    continue
+                url = art.get("links", {}).get("web", {}).get("href", "")
+                pub = to_beijing_iso(art.get("published", "")) if art.get("published") else ""
+                news.append({
+                    "tag": "赛前动态",
+                    "title": title,
+                    "url": url,
+                    "published_at": pub,
+                    "source": "ESPN FC（外媒原文）",
+                })
+        except Exception:
+            pass
+
+    enrich_standings_form(standings, fixtures)
 
     return {
-        "source": "ESPN Soccer API（免 Key 自动抓取）",
+        "source": "ESPN Soccer API + 中文资讯源（自动抓取）",
         "next_match": next_match_obj,
         "fixtures": fixtures,
         "standings": standings,
         "news": news,
     }
+
+
+def classify_zh_tag(title: str) -> str:
+    if any(k in title for k in ("伤", "停赛", "缺阵", "复出", "红牌", "黄牌", "手术")):
+        return "伤停动态"
+    if any(k in title for k in ("官宣", "官方", "公告", "续约", "签约", "加盟")):
+        return "官方公告"
+    return "赛前动态"
+
+
+def fetch_zh_news() -> list[dict[str, Any]]:
+    url = "https://news.google.com/rss/search?q=%E5%88%A9%E7%89%A9%E6%B5%A6+%E8%8B%B1%E8%B6%85+when:7d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "T030-LFC-Panel/1.0 (Mozilla/5.0)"})
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            xml_text = resp.read().decode("utf-8", errors="ignore")
+        root = ET.fromstring(xml_text)
+        items: list[dict[str, Any]] = []
+        for it in root.findall(".//item")[:8]:
+            raw_title = (it.findtext("title") or "").strip()
+            if not raw_title:
+                continue
+            source_name = (it.findtext("source") or "中文体育资讯").strip()
+            if " - " in raw_title and raw_title.endswith(source_name):
+                raw_title = raw_title[: -(len(source_name) + 3)].strip()
+            link = (it.findtext("link") or "").strip()
+            pub_raw = (it.findtext("pubDate") or "").strip()
+            pub_iso = ""
+            if pub_raw:
+                try:
+                    dt = parsedate_to_datetime(pub_raw)
+                    if dt.tzinfo is None:
+                        dt = dt.replace(tzinfo=timezone.utc)
+                    pub_iso = dt.astimezone(TZ_SHANGHAI).isoformat(timespec="seconds")
+                except Exception:
+                    pub_iso = ""
+            items.append({
+                "tag": classify_zh_tag(raw_title),
+                "title": raw_title,
+                "url": link,
+                "published_at": pub_iso,
+                "source": source_name,
+            })
+        return items[:6]
+    except Exception:
+        return []
+
+
+def enrich_standings_form(standings: list[dict[str, Any]], fixtures: list[dict[str, Any]]) -> None:
+    """根据已结束的英超赛程，为利物浦补充近期 5 场走势与上轮赛果。"""
+    pl_finished = [
+        f for f in fixtures
+        if f.get("competition_zh") == "英超"
+        and f.get("status") == "finished"
+        and isinstance(f.get("score"), dict)
+    ]
+    pl_finished.sort(key=lambda x: x.get("kickoff") or "")
+    recent = pl_finished[-5:]
+    form: list[str] = []
+    last_summary = ""
+    for f in recent:
+        is_home = f.get("home_zh") == "利物浦"
+        sc = f["score"]
+        gf = sc["home"] if is_home else sc["away"]
+        ga = sc["away"] if is_home else sc["home"]
+        opp = f.get("away_zh") if is_home else f.get("home_zh")
+        if gf > ga:
+            res, res_zh = "W", "胜"
+        elif gf == ga:
+            res, res_zh = "D", "平"
+        else:
+            res, res_zh = "L", "负"
+        form.append(res)
+        last_summary = f"{res_zh} {gf}-{ga} {opp}"
+
+    for row in standings:
+        if row.get("team_zh") == "利物浦":
+            row["form"] = form
+            if last_summary:
+                row["last_result"] = last_summary
+            break
 
 
 def load_existing(path: Path) -> dict[str, Any]:

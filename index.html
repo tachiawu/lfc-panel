@@ -4,24 +4,42 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <title>利物浦足球俱乐部 · 工作面板</title>
+  <title>利物浦足球俱乐部 · 赛程与资讯面板</title>
   <style>
     :root {
-      --bg: #101014;
-      --panel: #18181e;
-      --raised: #212127;
-      --line: #32323b;
-      --text: #f4f0ee;
-      --muted: #b8b3bd;
+      --bg: #0c0c10;
+      --panel: rgba(24, 22, 28, 0.88);
+      --raised: #221f27;
+      --line: rgba(255, 255, 255, 0.085);
+      --line-red: rgba(200, 16, 46, 0.38);
+      --text: #f6f2ef;
+      --muted: #b4aeb9;
       --red: #c8102e;
-      --gold: #e5c07b;
+      --red-bright: #e52040;
+      --gold: #e8c67e;
+      --green: #38b87c;
       --radius: 18px;
       font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", system-ui, sans-serif;
       color: var(--text);
       background: var(--bg);
     }
     * { box-sizing: border-box; }
-    body { margin: 0; font-size: 14px; line-height: 1.55; }
+    body {
+      margin: 0; font-size: 14px; line-height: 1.55; min-height: 100vh;
+      background:
+        radial-gradient(ellipse 900px 480px at 14% -4%, rgba(200, 16, 46, 0.24), transparent 68%),
+        radial-gradient(ellipse 680px 420px at 92% 18%, rgba(232, 198, 126, 0.09), transparent 65%),
+        repeating-linear-gradient(-32deg, rgba(255, 255, 255, 0.014) 0 1px, transparent 1px 36px),
+        var(--bg);
+      position: relative;
+      overflow-x: hidden;
+    }
+    body::after {
+      content: "Y.N.W.A. · EST. 1892";
+      position: fixed; right: 24px; bottom: 14px; z-index: 0; pointer-events: none;
+      font-size: clamp(22px, 3.6vw, 44px); font-weight: 900; letter-spacing: .22em;
+      color: rgba(232, 198, 126, 0.045); user-select: none;
+    }
     button, a { -webkit-tap-highlight-color: transparent; }
     button { font: inherit; cursor: pointer; }
     button:disabled { cursor: default; opacity: .5; }
@@ -29,127 +47,174 @@
     :focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
     [hidden] { display: none !important; }
     h1, h2, h3, p { margin: 0; }
-    .shell { width: min(1420px, calc(100% - 72px)); margin: 0 auto; }
-    .topbar { border-top: 3px solid var(--red); border-bottom: 1px solid var(--line); background: #141418; }
-    .bar { min-height: 96px; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-block: 16px; }
+    .shell { width: min(1400px, calc(100% - 64px)); margin: 0 auto; position: relative; z-index: 1; }
+    .topbar {
+      border-top: 3px solid var(--red);
+      border-bottom: 1px solid var(--line);
+      background: rgba(16, 15, 20, 0.86);
+      backdrop-filter: blur(12px);
+    }
+    .bar { min-height: 92px; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-block: 14px; }
     .brand, .actions, .section-head, .hero-meta, .matchup, .filters, .news-meta, .injury-heading {
       display: flex; align-items: center; gap: 12px;
     }
-    .crest {
-      flex: 0 0 auto; width: 43px; height: 49px; display: grid; place-items: center; padding-bottom: 5px;
+    .crest-wrap {
+      flex: 0 0 auto; width: 50px; height: 54px; display: grid; place-items: center;
+      filter: drop-shadow(0 4px 12px rgba(200, 16, 46, 0.45));
+    }
+    .crest-img { width: 48px; height: 52px; object-fit: contain; display: block; }
+    .crest-fallback {
+      width: 44px; height: 50px; display: none; place-items: center; padding-bottom: 5px;
       clip-path: polygon(0 0, 100% 0, 100% 74%, 50% 100%, 0 74%);
       background: linear-gradient(145deg, #ea2345, var(--red) 58%, #850e24);
-      color: #fff3dc; font-size: 23px; font-weight: 800;
+      color: #fff3dc; font-size: 20px; font-weight: 800;
     }
-    h1 { font-size: 21px; letter-spacing: .04em; }
-    .baseline { color: var(--muted); font-size: 12px; margin-top: 3px; }
+    h1 { font-size: 21px; letter-spacing: .04em; display: flex; align-items: center; gap: 10px; }
+    .club-tag {
+      font-size: 11px; font-weight: 700; letter-spacing: .12em; color: var(--gold);
+      padding: 2px 8px; border-radius: 999px; border: 1px solid rgba(232, 198, 126, 0.35);
+      background: rgba(232, 198, 126, 0.08);
+    }
+    .baseline { color: var(--muted); font-size: 12px; margin-top: 4px; }
     .actions { flex-wrap: wrap; justify-content: flex-end; }
     .clock { padding-right: 15px; margin-right: 3px; border-right: 1px solid var(--line); }
     .clock span, .clock time { display: block; }
     .clock span { font-size: 11px; color: var(--muted); }
-    .clock time { color: var(--gold); font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .clock time { color: var(--gold); font-variant-numeric: tabular-nums; white-space: nowrap; font-weight: 600; }
     .action {
-      display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px;
-      border-radius: 8px; border: 1px solid #42424e; background: var(--raised); color: var(--text);
-      white-space: nowrap; min-height: 40px;
+      display: inline-flex; align-items: center; gap: 8px; padding: 8px 13px;
+      border-radius: 10px; border: 1px solid rgba(255,255,255,0.14); background: var(--raised); color: var(--text);
+      white-space: nowrap; min-height: 40px; transition: background .15s ease, transform .15s ease;
     }
-    .action:hover { background: #34323b; }
-    .action.primary { background: var(--red); border-color: var(--red); color: white; font-weight: 700; }
-    .action.primary:hover { background: #ab0d27; }
-    main { padding-block: 26px 36px; display: grid; gap: 18px; }
-    .panel { min-width: 0; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); }
+    .action:hover { background: #312c37; transform: translateY(-1px); }
+    .action.primary { background: linear-gradient(135deg, var(--red-bright), var(--red)); border-color: transparent; color: white; font-weight: 700; box-shadow: 0 6px 18px rgba(200, 16, 46, 0.35); }
+    .action.primary:hover { filter: brightness(1.06); }
+    main { padding-block: 24px 44px; display: grid; gap: 20px; }
+    .panel {
+      min-width: 0; background: var(--panel); border: 1px solid var(--line);
+      border-radius: var(--radius); backdrop-filter: blur(10px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    }
     .stale-banner {
       padding: 12px 18px; border-radius: 12px; border: 1px solid #8a4b2a;
       background: #2f1c16; color: #ffd4b8; font-size: 13px;
       display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
     }
     .stale-banner strong { color: #ff9c6e; }
-    .lux-note { border-color: #4f422b; background: linear-gradient(120deg, #211c16, #18181e 72%); }
-    .lux-note-body { margin-top: 10px; white-space: pre-line; color: #ece6df; font-size: 13.5px; line-height: 1.7; }
+    .lux-note { border-color: rgba(232, 198, 126, 0.32); background: linear-gradient(120deg, rgba(38, 31, 22, 0.92), rgba(24, 22, 28, 0.9) 72%); }
+    .lux-note-body { margin-top: 10px; white-space: pre-line; color: #ece6df; font-size: 13.5px; line-height: 1.75; }
     .lux-note-meta { margin-top: 10px; font-size: 12px; color: var(--muted); display: flex; gap: 14px; flex-wrap: wrap; }
     .section-head { justify-content: space-between; flex-wrap: wrap; }
-    h2 { font-size: 17px; letter-spacing: .05em; }
+    h2 { font-size: 17px; letter-spacing: .04em; }
     .hero {
       position: relative; isolation: isolate; overflow: hidden; display: grid; align-items: center;
-      grid-template-columns: minmax(0, 1fr) auto; gap: 22px; padding: clamp(22px, 3.8vw, 52px);
-      border-color: #54323c;
-      background: radial-gradient(ellipse at 12% 0%, #431e29, transparent 65%), linear-gradient(110deg, #24191f, #18181e 70%);
+      grid-template-columns: minmax(0, 1fr) auto; gap: 24px; padding: clamp(24px, 3.6vw, 44px);
+      border-color: var(--line-red);
+      background:
+        radial-gradient(ellipse at 10% 0%, rgba(200, 16, 46, 0.36), transparent 62%),
+        linear-gradient(115deg, rgba(36, 20, 27, 0.96), rgba(22, 20, 27, 0.94) 70%);
     }
     .hero::after {
-      content: ""; position: absolute; inset: 0 0 0 62%; z-index: -1; opacity: .55;
-      background: repeating-linear-gradient(125deg, transparent 0 35px, #e5c07b16 36px 37px);
+      content: ""; position: absolute; inset: 0 0 0 58%; z-index: -1; opacity: .55;
+      background: repeating-linear-gradient(125deg, transparent 0 34px, rgba(232, 198, 126, 0.1) 35px 36px);
       mask-image: linear-gradient(90deg, transparent, black);
     }
-    .hero h2 { color: var(--gold); }
+    .hero h2 { color: var(--gold); font-size: 15px; }
     .hero h2::before { content: ""; display: inline-block; width: 18px; height: 2px; margin: 0 9px 5px 0; background: var(--gold); }
-    .matchup { margin: 17px 0 12px; flex-wrap: wrap; gap: 7px 15px; font-size: clamp(24px, 3.5vw, 51px); font-weight: 800; line-height: 1.22; }
-    .matchup small { font-size: .34em; color: var(--gold); }
-    .hero-meta { color: var(--muted); flex-wrap: wrap; gap: 6px 14px; }
-    .pill { display: inline-block; padding: 2px 8px; border-radius: 100px; font-size: 12px; white-space: nowrap; }
-    .competition { background: #3d2630; color: #ffb5c0; }
+    .matchup { margin: 14px 0 12px; flex-wrap: wrap; gap: 7px 15px; font-size: clamp(26px, 3.4vw, 48px); font-weight: 800; line-height: 1.2; }
+    .matchup small { font-size: .34em; color: var(--gold); font-weight: 600; }
+    .hero-meta { color: var(--muted); flex-wrap: wrap; gap: 8px 14px; }
+    .pill { display: inline-flex; align-items: center; gap: 4px; padding: 2px 9px; border-radius: 100px; font-size: 12px; white-space: nowrap; }
+    .competition { background: rgba(200, 16, 46, 0.22); color: #ffb8c4; border: 1px solid rgba(200, 16, 46, 0.35); }
+    .badge-home { background: rgba(200, 16, 46, 0.28); color: #ffd4dc; border: 1px solid rgba(229, 32, 64, 0.45); font-weight: 700; }
+    .badge-away { background: rgba(92, 118, 158, 0.22); color: #c7d9f5; border: 1px solid rgba(124, 154, 198, 0.32); }
     .countdown-label { display: block; margin-bottom: 8px; color: var(--muted); font-size: 12px; }
-    .countdown { display: flex; gap: 7px; }
+    .countdown { display: flex; gap: 8px; }
     .countdown div {
-      display: grid; justify-items: center; min-width: 57px; padding: 8px 9px;
-      border: 1px solid #ffffff19; border-radius: 10px; background: #131317ba;
+      display: grid; justify-items: center; min-width: 60px; padding: 10px 9px;
+      border: 1px solid rgba(232, 198, 126, 0.22); border-radius: 12px; background: rgba(14, 13, 18, 0.78);
     }
-    .countdown strong { color: var(--gold); font-size: 25px; line-height: 1.2; font-variant-numeric: tabular-nums; }
+    .countdown strong { color: var(--gold); font-size: 26px; line-height: 1.2; font-variant-numeric: tabular-nums; }
     .countdown span { font-size: 11px; color: var(--muted); }
-    #focus-status { color: var(--gold); }
-    .dashboard-grid { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); gap: 18px; }
-    .stack { display: grid; align-content: start; gap: 18px; }
-    .content { padding: 19px 21px; }
-    .filters { flex-wrap: wrap; gap: 5px; }
-    .segment { padding: 3px; border: 1px solid var(--line); border-radius: 9px; background: #131317; }
+    #focus-status { color: var(--gold); font-weight: 600; }
+    .dashboard-grid { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1.05fr); gap: 20px; }
+    .stack { display: grid; align-content: start; gap: 20px; }
+    .content { padding: 22px 24px; }
+    .filters { flex-wrap: wrap; gap: 6px; }
+    .segment { padding: 3px; border: 1px solid var(--line); border-radius: 10px; background: rgba(14, 13, 18, 0.7); }
     .filter-button {
       border: 1px solid transparent; background: transparent; color: var(--muted);
-      border-radius: 7px; padding: 4px 9px; font-size: 12px; white-space: nowrap;
+      border-radius: 7px; padding: 5px 11px; font-size: 12px; white-space: nowrap; transition: all .15s ease;
     }
     .filter-button:hover { color: var(--text); }
-    .filter-button[aria-pressed="true"] { background: #38232b; color: #ffd3db; border-color: #60313d; }
-    .schedule-filters { margin-block: 12px 7px; }
+    .filter-button[aria-pressed="true"] { background: rgba(200, 16, 46, 0.26); color: #ffd9e0; border-color: rgba(200, 16, 46, 0.45); }
+    .schedule-filters { margin-block: 14px 12px; }
     .table-scroll { overflow-x: auto; }
     table { width: 100%; border-collapse: collapse; text-align: left; font-variant-numeric: tabular-nums; }
-    th, td { padding: 8px 7px; border-bottom: 1px solid var(--line); }
-    th { font-size: 11px; font-weight: 500; color: var(--muted); }
-    td { font-size: 13px; }
+    th, td { padding: 12px 9px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+    th { font-size: 11px; font-weight: 600; color: var(--muted); letter-spacing: .04em; }
+    td { font-size: 13.5px; }
     tr:last-child td { border-bottom: 0; }
     td:first-child, th:first-child { padding-left: 0; }
     td:last-child, th:last-child { padding-right: 0; }
-    .schedule { min-width: 470px; }
+    .schedule { min-width: 500px; }
+    .schedule tbody tr:hover { background: rgba(255, 255, 255, 0.025); }
     .schedule time, .schedule .score { white-space: nowrap; }
     .match-teams { font-weight: 600; }
-    .venue { color: var(--muted); font-size: 12px; }
+    .venue-sub { display: block; font-size: 11px; color: var(--muted); font-weight: 400; margin-top: 2px; }
     .score, .gap-note, .standing-highlight td { color: var(--gold); }
-    .standing-highlight { background: #34232b; }
-    .standing-highlight td:first-child { box-shadow: inset 2px 0 var(--red); padding-left: 7px; }
-    .points { text-align: right; }
-    .standings th:last-child, .standings td:last-child { padding-right: 7px; }
-    .gap-note { margin-top: 8px; font-size: 12px; }
+    .standing-highlight { background: rgba(200, 16, 46, 0.16); }
+    .standing-highlight td:first-child { box-shadow: inset 3px 0 var(--red-bright); padding-left: 8px; }
+    .points { text-align: right; font-weight: 700; }
+    .num { text-align: right; color: var(--muted); font-size: 12.5px; }
+    .standings th:last-child, .standings td:last-child { padding-right: 8px; }
+    .toggle-more {
+      margin-top: 14px; width: 100%; padding: 9px 12px; border-radius: 10px;
+      border: 1px dashed rgba(255,255,255,0.16); background: rgba(255,255,255,0.02);
+      color: var(--muted); font-size: 12.5px; transition: all .15s ease;
+    }
+    .toggle-more:hover { color: var(--gold); border-color: rgba(232, 198, 126, 0.4); background: rgba(232, 198, 126, 0.06); }
+    .form-card {
+      margin-top: 14px; padding: 13px 15px; border-radius: 12px;
+      border: 1px solid rgba(200, 16, 46, 0.32); background: rgba(200, 16, 46, 0.08);
+      display: grid; gap: 8px; cursor: pointer; transition: border-color .15s ease, background .15s ease;
+    }
+    .form-card:hover { border-color: rgba(232, 198, 126, 0.48); background: rgba(200, 16, 46, 0.13); }
+    .form-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+    .form-dots { display: inline-flex; align-items: center; gap: 5px; }
+    .dot {
+      width: 22px; height: 22px; border-radius: 6px; display: grid; place-items: center;
+      font-size: 11px; font-weight: 800; color: #fff;
+    }
+    .dot-W { background: #26895b; }
+    .dot-D { background: #9b7d31; }
+    .dot-L { background: #a82438; }
+    .last-badge { font-size: 12.5px; font-weight: 700; color: var(--text); }
+    .gap-note { font-size: 12px; color: var(--gold); }
     .uefa { display: grid; grid-template-columns: 1fr auto; gap: 8px 12px; align-items: center; }
     .uefa-stats { display: flex; gap: 22px; align-items: baseline; flex-wrap: wrap; color: var(--muted); }
     .uefa-stats strong { font-size: 24px; color: var(--text); font-variant-numeric: tabular-nums; }
-    .zone { color: var(--gold); background: #373021; }
-    .news-list, .injuries { list-style: none; padding: 0; margin: 9px 0 0; }
-    .news-list li, .injuries li { padding-block: 9px; border-top: 1px solid var(--line); }
+    .zone { color: var(--gold); background: rgba(232, 198, 126, 0.14); border: 1px solid rgba(232, 198, 126, 0.28); }
+    .news-list, .injuries { list-style: none; padding: 0; margin: 12px 0 0; }
+    .news-list li, .injuries li { padding-block: 11px; border-top: 1px solid var(--line); }
     .news-list li:last-child, .injuries li:last-child { padding-bottom: 0; }
-    .news-meta { flex-wrap: wrap; gap: 4px 9px; color: var(--muted); font-size: 11px; }
-    .news-meta .pill { font-size: 11px; padding-block: 0; }
-    h3 { font-size: 14px; margin-top: 3px; }
+    .news-meta { flex-wrap: wrap; gap: 6px 10px; color: var(--muted); font-size: 11.5px; }
+    .news-meta .pill { font-size: 11px; padding-block: 1px; }
+    h3 { font-size: 14.5px; margin-top: 5px; line-height: 1.45; }
     .news-list h3 a:hover { color: var(--gold); text-decoration: underline; }
-    .news-list p, .injuries p, .empty { font-size: 12px; color: var(--muted); }
+    .news-list p, .injuries p, .empty { font-size: 12.5px; color: var(--muted); }
     .injury-heading { justify-content: space-between; }
     .injuries h3 { margin: 0; }
-    .injuries p { margin-top: 3px; }
-    .out { background: #472530; color: #ffb4c1; }
-    .doubtful { background: #3d3120; color: #f4cc86; }
-    .returned { background: #1d382f; color: #9be0c4; }
-    .empty { padding-block: 12px; }
+    .injuries p { margin-top: 4px; }
+    .out { background: rgba(200, 16, 46, 0.26); color: #ffb4c1; }
+    .doubtful { background: rgba(186, 138, 42, 0.24); color: #f4cc86; }
+    .returned { background: rgba(42, 140, 96, 0.26); color: #9be0c4; }
+    .empty { padding-block: 14px; }
     #message { color: var(--gold); }
     @media (max-width: 1050px) {
       .bar { align-items: flex-start; }
-      .shell { width: calc(100% - 40px); }
-      .dashboard-grid { grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); }
+      .shell { width: calc(100% - 36px); }
+      .dashboard-grid { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); }
     }
     @media (max-width: 850px) {
       .bar { flex-wrap: wrap; gap: 14px; }
@@ -158,10 +223,10 @@
     }
     @media (max-width: 600px) {
       .shell { width: calc(100% - 24px); }
-      main, .dashboard-grid, .stack { gap: 12px; }
-      main { padding-top: 12px; }
-      .content { padding: 15px; }
-      .hero { grid-template-columns: minmax(0, 1fr); padding: 19px; gap: 16px; }
+      main, .dashboard-grid, .stack { gap: 14px; }
+      main { padding-top: 14px; }
+      .content { padding: 16px; }
+      .hero { grid-template-columns: minmax(0, 1fr); padding: 20px; gap: 16px; }
       .matchup { font-size: clamp(23px, 5vw, 30px); margin-block: 9px; }
       .actions { gap: 7px; }
       .clock { flex: 0 0 100%; border-right: 0; }
@@ -174,9 +239,13 @@
   <header class="topbar">
     <div class="shell bar">
       <div class="brand">
-        <span class="crest" aria-hidden="true">利</span>
+        <div class="crest-wrap" aria-hidden="true">
+          <img class="crest-img" src="https://a.espncdn.com/i/teamlogos/soccer/500/364.png" alt="利物浦足球俱乐部队徽"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+          <span class="crest-fallback">LFC</span>
+        </div>
         <div>
-          <h1>利物浦足球俱乐部</h1>
+          <h1>利物浦足球俱乐部 <span class="club-tag">Y.N.W.A.</span></h1>
           <p class="baseline" id="baseline">正在加载 lfc-status.json ...</p>
         </div>
       </div>
@@ -240,20 +309,33 @@
         </div>
         <div class="table-scroll" tabindex="0" role="region" aria-label="近期赛程表">
           <table class="schedule" aria-labelledby="schedule-heading">
-            <thead><tr><th scope="col">北京时间</th><th scope="col">赛事</th><th scope="col">对阵</th><th scope="col">主客场</th><th scope="col" id="schedule-score-heading" hidden>比分</th></tr></thead>
+            <thead><tr><th scope="col">北京时间</th><th scope="col">赛事</th><th scope="col">对阵与球场</th><th scope="col">主客场</th><th scope="col" id="schedule-score-heading" hidden>比分</th></tr></thead>
             <tbody id="schedule-body"></tbody>
           </table>
         </div>
+        <button class="toggle-more" id="toggle-schedule" type="button" hidden></button>
       </section>
 
       <div class="stack">
         <section class="panel content" aria-labelledby="premier-heading">
-          <h2 id="premier-heading">英超积分榜</h2>
+          <div class="section-head" style="margin-bottom: 10px;">
+            <h2 id="premier-heading">英超积分榜</h2>
+            <span class="pill competition" style="font-size: 11px;">含近况联动</span>
+          </div>
           <table class="standings" aria-labelledby="premier-heading">
-            <thead><tr><th scope="col">排名</th><th scope="col">球队</th><th scope="col" class="points">积分</th></tr></thead>
+            <thead><tr><th scope="col">排名</th><th scope="col">球队</th><th scope="col" class="num">赛</th><th scope="col" class="num">胜/平/负</th><th scope="col" class="points">积分</th></tr></thead>
             <tbody id="premier-body"></tbody>
           </table>
-          <p class="gap-note" id="premier-gap"></p>
+          <div class="form-card" id="lfc-form-card" title="点击切换到左侧「近期战绩」查看详情" hidden>
+            <div class="form-row">
+              <span class="last-badge" id="lfc-last-result">上轮赛果</span>
+              <div class="form-dots" id="lfc-form-dots" aria-label="近五场英超走势"></div>
+            </div>
+            <div class="form-row">
+              <span class="gap-note" id="premier-gap"></span>
+              <span style="font-size: 11px; color: var(--muted);">点此查看近期战绩 →</span>
+            </div>
+          </div>
         </section>
         <section class="panel content uefa" id="uefa-panel" aria-labelledby="uefa-heading" hidden>
           <h2 id="uefa-heading">欧冠联赛阶段</h2>
@@ -288,6 +370,7 @@
       const get = (id) => document.getElementById(id);
       const timeZone = "Asia/Shanghai";
       const STALE_MS = 36 * 60 * 60 * 1000;
+      const DEFAULT_SCHEDULE_LIMIT = 8;
       const clockFormat = new Intl.DateTimeFormat("zh-CN", {
         timeZone, month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit",
         second: "2-digit", hourCycle: "h23",
@@ -318,7 +401,6 @@
         return resp.json();
       }
 
-      // 独立加载 lux-note.json：不存在时不报错、自动隐藏
       fetchJsonSafe("./lux-note.json")
         .then((note) => {
           if (!note || !note.body) return;
@@ -339,7 +421,7 @@
         statusData = await fetchJsonSafe("./lfc-status.json");
       } catch (err) {
         get("baseline").textContent = "无法读取 lfc-status.json";
-        get("message").textContent = "未加载到 lfc-status.json（请通过 GitHub Pages 或本地 HTTP 服务访问，勿直接 file:// 打开）。";
+        get("message").textContent = "未加载到 lfc-status.json（请通过 GitHub Pages 或本地 HTTP 服务访问）。";
         get("message").hidden = false;
         return;
       }
@@ -347,7 +429,6 @@
       const club = statusData.team?.name_zh || "利物浦";
       const all = "全部";
 
-      // 顶部更新信息与 36 小时过期检测
       const updatedTs = Date.parse(statusData.updated_at || "");
       const updatedLabel = Number.isFinite(updatedTs) ? matchFormat.format(new Date(updatedTs)) : "未知时间";
       get("baseline").textContent = `更新时间：${updatedLabel}（北京时间） · 来源：${statusData.source || "未注明"}`;
@@ -365,7 +446,6 @@
       }
       checkStale(Date.now());
 
-      // 咪咕观赛链接联动
       const watch = statusData.next_match?.watch;
       if (watch) {
         const watchLink = get("watch-link");
@@ -373,7 +453,6 @@
         if (watch.label) watchLink.innerHTML = `前往${escapeHtml(watch.label)}观赛 <span aria-hidden="true">↗</span>`;
       }
 
-      // 归一化赛程列表
       const rawFixtures = Array.isArray(statusData.fixtures) ? statusData.fixtures : [];
       const matches = rawFixtures.map((f, idx) => {
         const homeZh = f.home_zh || "";
@@ -399,11 +478,16 @@
       const pending = matches.filter((m) => m.status !== "finished" && m.score === null);
       const upcoming = (now) => pending.filter((m) => m.start > now);
       const homeAway = (m) => (m.isHome ? "主场" : "客场");
+      const homeAwayBadge = (m) => m.isHome
+        ? '<span class="pill badge-home">主场</span>'
+        : '<span class="pill badge-away">客场</span>';
 
       const exportButton = get("export-calendar");
+      const toggleScheduleBtn = get("toggle-schedule");
       let matchStatus = "upcoming";
       let competition = all;
       let newsTag = all;
+      let showAllSchedule = false;
       let focusKey = "";
 
       function resolveFocus(now) {
@@ -437,7 +521,8 @@
             get("focus-match").innerHTML = `<span>${escapeHtml(match.homeZh)}</span><small>对阵</small><span>${escapeHtml(match.awayZh)}</span>`;
             const roundText = match.round ? `第 ${match.round} 轮 · ` : "";
             get("focus-meta").innerHTML = `<span class="pill competition">${escapeHtml(match.competition)}</span>
-              <span>${roundText}${homeAway(match)} · ${escapeHtml(match.venue)}</span><span>北京时间 ${timeTag(match.kickoff)}</span>`;
+              ${homeAwayBadge(match)}
+              <span>${roundText}${escapeHtml(match.venue)}</span><span>北京时间 ${timeTag(match.kickoff)}</span>`;
           } else {
             get("focus-match").textContent = "暂无待赛对阵";
             get("focus-meta").innerHTML = "";
@@ -468,17 +553,31 @@
 
       function renderSchedule(now) {
         const showResults = matchStatus === "results";
-        const rows = (showResults ? results : upcoming(now)).filter((m) => {
+        const allRows = (showResults ? results : upcoming(now)).filter((m) => {
           if (competition === "杯赛") return m.competition === "联赛杯" || m.competition === "足总杯" || m.competition === "杯赛";
           return competition === all || m.competition === competition;
         });
+        const visibleRows = showAllSchedule ? allRows : allRows.slice(0, DEFAULT_SCHEDULE_LIMIT);
         get("schedule-score-heading").hidden = !showResults;
-        get("schedule-body").innerHTML = rows.map((m) => {
-          const scoreText = showResults && m.score ? `${m.score.home} 比 ${m.score.away}` : "";
-          return `<tr><td>${timeTag(m.kickoff)}</td><td>${escapeHtml(m.competition)}</td>
-            <td class="match-teams">${escapeHtml(m.homeZh)} 对阵 ${escapeHtml(m.awayZh)}</td>
-            <td class="venue">${homeAway(m)}</td>${showResults ? `<td class="score">${escapeHtml(scoreText)}</td>` : ""}</tr>`;
+        get("schedule-body").innerHTML = visibleRows.map((m) => {
+          const scoreText = showResults && m.score ? `${m.score.home} - ${m.score.away}` : "";
+          return `<tr>
+            <td>${timeTag(m.kickoff)}</td>
+            <td><span class="pill competition" style="font-size:11px;">${escapeHtml(m.competition)}</span></td>
+            <td class="match-teams">${escapeHtml(m.homeZh)} vs ${escapeHtml(m.awayZh)}<span class="venue-sub">${escapeHtml(m.venue)}</span></td>
+            <td>${homeAwayBadge(m)}</td>
+            ${showResults ? `<td class="score">${escapeHtml(scoreText)}</td>` : ""}
+          </tr>`;
         }).join("") || `<tr><td class="empty" colspan="${showResults ? 5 : 4}">暂无符合筛选条件的${showResults ? "战绩" : "赛程"}。</td></tr>`;
+
+        if (allRows.length > DEFAULT_SCHEDULE_LIMIT) {
+          toggleScheduleBtn.hidden = false;
+          toggleScheduleBtn.textContent = showAllSchedule
+            ? `收起至最近 ${DEFAULT_SCHEDULE_LIMIT} 场 ↑`
+            : `展开全部（共 ${allRows.length} 场） ↓`;
+        } else {
+          toggleScheduleBtn.hidden = true;
+        }
       }
 
       function renderStandings() {
@@ -487,12 +586,37 @@
         const lfc = table.find((r) => r.team_zh === club);
         const displayRows = lfc && !top5.some((r) => r.team_zh === club) ? [...top5, lfc] : top5;
 
-        get("premier-body").innerHTML = displayRows.map(({ rank, team_zh, points }) =>
-          `<tr${team_zh === club ? ' class="standing-highlight"' : ""}><td>${escapeHtml(rank)}</td>
-            <td>${escapeHtml(team_zh)}</td><td class="points">${escapeHtml(points)}</td></tr>`
-        ).join("") || '<tr><td class="empty" colspan="3">暂无积分榜数据。</td></tr>';
+        get("premier-body").innerHTML = displayRows.map(({ rank, team_zh, played, won, drawn, lost, points }) =>
+          `<tr${team_zh === club ? ' class="standing-highlight"' : ""}>
+            <td>${escapeHtml(rank)}</td>
+            <td>${escapeHtml(team_zh)}</td>
+            <td class="num">${escapeHtml(played ?? "-")}</td>
+            <td class="num">${escapeHtml(won ?? "-")}/${escapeHtml(drawn ?? "-")}/${escapeHtml(lost ?? "-")}</td>
+            <td class="points">${escapeHtml(points)}</td>
+          </tr>`
+        ).join("") || '<tr><td class="empty" colspan="5">暂无积分榜数据。</td></tr>';
 
         if (lfc) {
+          // 计算利物浦近 5 场英超走势（优先用 JSON 中的 form，否则现场从 results 计算）
+          let form = Array.isArray(lfc.form) && lfc.form.length ? lfc.form : [];
+          let lastResult = lfc.last_result || "";
+          if (!form.length) {
+            const plRes = results.filter((m) => m.competition === "英超" && m.score).slice(0, 5).reverse();
+            for (const m of plRes) {
+              const gf = m.isHome ? m.score.home : m.score.away;
+              const ga = m.isHome ? m.score.away : m.score.home;
+              const opp = m.isHome ? m.awayZh : m.homeZh;
+              const r = gf > ga ? "W" : gf === ga ? "D" : "L";
+              const rZh = r === "W" ? "胜" : r === "D" ? "平" : "负";
+              form.push(r);
+              lastResult = `${rZh} ${gf}-${ga} ${opp}`;
+            }
+          }
+          const zhMap = { W: "胜", D: "平", L: "负" };
+          get("lfc-last-result").textContent = lastResult ? `上轮英超：${lastResult}` : "利物浦近期走势";
+          get("lfc-form-dots").innerHTML = form.map((r) =>
+            `<span class="dot dot-${escapeHtml(r)}" title="${zhMap[r] || r}">${zhMap[r] || r}</span>`
+          ).join("");
           get("premier-gap").textContent = ["阿森纳", "曼城"].map((name) => {
             const rival = table.find((r) => r.team_zh === name);
             if (!rival) return "";
@@ -500,6 +624,7 @@
             if (gap === 0) return `与${name}同分`;
             return gap > 0 ? `距${name} ${gap} 分` : `领先${name} ${-gap} 分`;
           }).filter(Boolean).join(" · ");
+          get("lfc-form-card").hidden = false;
         }
 
         if (statusData.champions_league) {
@@ -535,7 +660,7 @@
             <div class="news-meta"><span class="pill competition">${escapeHtml(item.tag)}</span>
               <span>${escapeHtml(item.source)}</span>${timeTag(item.publishedAt)}</div>
             <h3>${titleHtml}</h3>${item.summary ? `<p>${escapeHtml(item.summary)}</p>` : ""}</article></li>`;
-        }).join("") || '<li class="empty">暂无资讯（可在 lfc-status.json 的 manual.news 中手动补充）。</li>';
+        }).join("") || '<li class="empty">暂无该标签资讯。</li>';
       }
 
       function renderInjuries() {
@@ -575,6 +700,23 @@
           onChange(button.dataset.value);
         });
       }
+
+      // 点击积分榜「近况联动卡」自动切换到左侧「近期战绩」
+      get("lfc-form-card").addEventListener("click", () => {
+        matchStatus = "results";
+        showAllSchedule = false;
+        const group = get("match-status");
+        for (const btn of group.querySelectorAll("button")) {
+          btn.setAttribute("aria-pressed", String(btn.dataset.value === "results"));
+        }
+        renderSchedule(Date.now());
+        get("schedule-heading").scrollIntoView({ behavior: "smooth", block: "nearest" });
+      });
+
+      toggleScheduleBtn.addEventListener("click", () => {
+        showAllSchedule = !showAllSchedule;
+        renderSchedule(Date.now());
+      });
 
       const calendarDate = (value) => new Date(value).toISOString().replace(/[-:]/g, "").replace(/\.\d{3}Z$/, "Z");
       const calendarText = (value) => String(value).replace(/\\/g, "\\\\")
@@ -627,8 +769,8 @@
         setTimeout(() => URL.revokeObjectURL(url), 1000);
       }
 
-      bindFilters("match-status", (value) => { matchStatus = value; renderSchedule(Date.now()); });
-      bindFilters("match-competition", (value) => { competition = value; renderSchedule(Date.now()); });
+      bindFilters("match-status", (value) => { matchStatus = value; showAllSchedule = false; renderSchedule(Date.now()); });
+      bindFilters("match-competition", (value) => { competition = value; showAllSchedule = false; renderSchedule(Date.now()); });
       bindFilters("news-filter", (value) => { newsTag = value; renderNews(); });
       exportButton.addEventListener("click", downloadCalendar);
       renderStandings();
