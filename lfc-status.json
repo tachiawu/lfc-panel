@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T14:52:26+08:00",
+  "updated_at": "2026-12-28T02:21:20+08:00",
   "source": "ESPN Soccer API + 懂球帝/虎扑/网易 + 英文外媒（自动抓取）",
   "team": {
     "name": "Liverpool",
@@ -653,6 +653,18 @@
     },
     {
       "rank": 8,
+      "team_zh": "切尔西",
+      "played": 17,
+      "won": 8,
+      "drawn": 2,
+      "lost": 7,
+      "gf": 33,
+      "ga": 30,
+      "gd": 3,
+      "points": 26
+    },
+    {
+      "rank": 9,
       "team_zh": "赫尔城",
       "played": 17,
       "won": 6,
@@ -664,7 +676,7 @@
       "points": 25
     },
     {
-      "rank": 9,
+      "rank": 10,
       "team_zh": "纽卡斯尔联",
       "played": 17,
       "won": 7,
@@ -674,18 +686,6 @@
       "ga": 23,
       "gd": 3,
       "points": 25
-    },
-    {
-      "rank": 10,
-      "team_zh": "切尔西",
-      "played": 16,
-      "won": 7,
-      "drawn": 2,
-      "lost": 7,
-      "gf": 30,
-      "ga": 29,
-      "gd": 1,
-      "points": 23
     },
     {
       "rank": 11,
@@ -750,13 +750,13 @@
     {
       "rank": 16,
       "team_zh": "考文垂",
-      "played": 16,
+      "played": 17,
       "won": 5,
       "drawn": 1,
-      "lost": 10,
-      "gf": 17,
-      "ga": 34,
-      "gd": -17,
+      "lost": 11,
+      "gf": 18,
+      "ga": 37,
+      "gd": -19,
       "points": 16
     },
     {
@@ -855,30 +855,30 @@
   "news": [
     {
       "tag": "赛前动态",
-      "title": "[流言板]TA：利物浦赛后极为不满主裁英格兰判罚；伊萨克状态很糟糕",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTaTZFa2kzYmR6WFdXT1pPME5TU3NYS21xSk15NzZGazFNS3F5QVNBeFlCX3dSX2JfWDdTS3BiODhyWDl2R2pQbHFtRQ?oc=5",
-      "published_at": "2026-12-27T14:44:45+08:00",
+      "title": "[流言板]利物浦青训前锋丹斯得到摩纳哥/马赛关注，权衡是否出国闯荡",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4Q1BuS3F1ZDZ4YmM4ZWl6UW1TekY0T1R2Ylo5TFNWemNSZzNFQTRMc2RZX2ZlOWdRYWtHRHlaRWtRVndMSkU4WVNrRTRSdw?oc=5",
+      "published_at": "2026-12-28T01:26:17+08:00",
+      "source": "虎扑体育网"
+    },
+    {
+      "tag": "官方公告",
+      "title": "[流言板]8球9助！利物浦官方晒海报祝贺维尔茨达成英超50场里程碑",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1uR0VHdU9zQXZMRURiUzBfcVpHbGtFMTAtcW5BT0pSdXZWcGR4TllkNkE4UlB2M2x2d0xPTk5qYjB3eEI2dFkwVDVJNA?oc=5",
+      "published_at": "2026-12-27T23:31:42+08:00",
       "source": "虎扑体育网"
     },
     {
       "tag": "赛前动态",
-      "title": "伊萨克 7 场球荒，裁判又补一刀：利物浦 1-1 赫尔城，这1 分究竟该记在谁头上",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQV84VFczVTVsUURsOWlsYzduTXV0NGY3MjRnYmRMUDV4Y0xFaTl5eUVUVHQ1Z1RaaHdPc3NEQm93Q0JDV3gxbjJCWllGOGNkcm0xLWxYZ3RBMUtBRUFsRUdrazdTWUZwQzVDZWViNXlqVFNJNW1GSHBLTnBOeTRUbnFR?oc=5",
-      "published_at": "2026-12-27T14:11:00+08:00",
-      "source": "网易新闻客户端"
+      "title": "[流言] 利物浦向布莱顿询问明特，冬窗有意开启谈判",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1DeDdpR21VYm44RnBUd0x1NGVRWWNSZlJ5TzdtRmtzS3dmaUFqenMycm16TDM2UHhuY2JLZjAzUWpITEVvSUExTFVhNExjQQ?oc=5",
+      "published_at": "2026-12-28T00:42:09+08:00",
+      "source": "虎扑体育网"
     },
     {
-      "tag": "赛前动态",
-      "title": "小雷为利物浦鸣不平，理解规则却称戈麦斯离场实打实害了球队",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UUFBKX3pSalA4MEEwZlB0TXJ2bjVYdkxzUGtJTHZQc0kyUHdORTg5anlKYXpKZ2hRZFIxNnR0MnFQX2ZfRFR2T2lQcmRXVW9IQmFwR0p2RHlVM0hF?oc=5",
-      "published_at": "2026-12-27T12:33:00+08:00",
-      "source": "网易新闻客户端"
-    },
-    {
-      "tag": "赛前动态",
-      "title": "[流言板]【集锦】赫尔城1-1利物浦，麦卡头球破门，伊萨克中框",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE01aTRDNlkwRFRSX3ZzSVQySHprTEQzekg5aFBaRDRkaVd1WEFWWDA1RUdrdjRXTm1ndVNsYU93bHoxLVl0RllSR2t1aw?oc=5",
-      "published_at": "2026-12-27T12:16:04+08:00",
+      "tag": "官方公告",
+      "title": "[流言板]8球9助！利物浦官方晒海报祝贺维尔茨达成英超50场里程碑",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5FdmZ2LVB3ZHhuTm0wTHA4RFBiUTJ5WEZVYTlXNnFtbDRLT0luV0hVb25VTlhrYm5xSlZYWG91aW9YRkhSN3pUV1UxTjFJQQ?oc=5",
+      "published_at": "2026-12-27T23:30:57+08:00",
       "source": "虎扑体育网"
     },
     {
