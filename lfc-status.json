@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T15:44:37+08:00",
+  "updated_at": "2026-12-29T07:12:04+08:00",
   "source": "ESPN Soccer API + 懂球帝/虎扑/网易 + 英文外媒（自动抓取）",
   "team": {
     "name": "Liverpool",
@@ -855,44 +855,44 @@
   "news": [
     {
       "tag": "赛前动态",
-      "title": "罗马诺透露利物浦正在极力淡化关于威洛克的报道。",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1FSkhFZUxvUFRNckhZdlJURGJFVWg5S0RZc2F2RDVkTnNGVVJvUmZVSkU1eWFncDgwS1h4eG05RGRuVkZicElqSDNBWExHZw?oc=5",
-      "published_at": "2026-12-28T14:08:44+08:00",
-      "source": "虎扑体育网"
-    },
-    {
-      "tag": "赛前动态",
-      "title": "现在的利物浦需要索伯斯洛伊转变成赖斯这种中场类型而不是像贝林厄姆",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBWWm5fRlVwUGtwbkcyVEgxUENBd1dTdmphVFlqM2k3ZHZWalJEd3U3YnFQYkhRZTZrRlZQRHdsOVU4czlnTzQ5ZjQtNV9xdw?oc=5",
-      "published_at": "2026-12-28T15:06:26+08:00",
-      "source": "虎扑体育网"
-    },
-    {
-      "tag": "赛前动态",
-      "title": "Boss魔咒塔子和利物浦都没逃过",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE45WXFydElLMUs3ZVd0SnlnS0YzS2s2TVJOdmZSWjNJOWpqR1JZNlZmdDEtejk1WF81eWlKWldCTVVuT3k4SmFiUmp0Unp0QQ?oc=5",
-      "published_at": "2026-12-28T15:17:39+08:00",
-      "source": "虎扑体育网"
-    },
-    {
-      "tag": "赛前动态",
-      "title": "比伊萨克还坑！利物浦头号卧底彻底现形！伊劳拉该直接弃用",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVmZnNWdqcFpjdG5tRkVPMHFTRmF6Zjl5MnBQbUdSbVhqNUlKV0xXMnhjSFM3anVTOVR1RnhsZlE0VWgza2lZSUxXX09xdlRqV2lCUWtCRDJzaEFycjhObG55U05qdWg2enRIRlVJQ200YVU2SGxxN0Zqdkw5VmJNWDJB?oc=5",
-      "published_at": "2026-12-28T10:04:00+08:00",
+      "title": "两位前英超裁判声援达伦-英格兰，称利物浦争议丢球完全合规",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZkxmSnNXY3l5RjdEeUdobndZWlEyOTlMRFA2cDBFdGlmczhGcEtQd3k5cWFqOXBDdXFRTVoxNGRLQnZEREswQzh1YkFBMEN2NlBac0hpWG9sQ210TXdqcUJMakZSMU5fUmNHMGo2a3dad3BKTG1tT0dsV2ZGbVdWVFhn?oc=5",
+      "published_at": "2026-12-29T05:08:00+08:00",
       "source": "网易新闻客户端"
+    },
+    {
+      "tag": "赛前动态",
+      "title": "英媒：范登贝尔赫表现出色，利物浦手握17.5%二转分成",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTzFlbUY3UjF6eDgzemZHekp5Wm9TajIyMjRaX0JwYk55LVlUbkc2WDBuOUtiOU43OGtNbFZ5UC1KUmwtU2tYNnYxaERUMC1HejhjV1hGdmZ6NUU1cjZrZ0lMeVBjbkZJMS11WlVFbEZHLU5IS3dKS3FmUkp2dU03d2Jn?oc=5",
+      "published_at": "2026-12-29T04:59:00+08:00",
+      "source": "网易新闻客户端"
+    },
+    {
+      "tag": "赛前动态",
+      "title": "[流言板]图片报独家：多特考虑从利物浦租弗林蓬半年，各方态度不明",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5HREYxWHdZT25qcUlSWkhSMk5xV1htSUx2c2FFdTVxS3hoWUpwX29pUmIxU25sVGVadFF6NXh0QkNBNmtSNW1fQzdSM1VLUQ?oc=5",
+      "published_at": "2026-12-29T01:48:37+08:00",
+      "source": "虎扑体育网"
+    },
+    {
+      "tag": "赛前动态",
+      "title": "[流言板]图片报独家：多特考虑从利物浦租弗林蓬半年，各方态度不明",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE42UTA4NXlFNUlGQ1VocHJaWmpUZjhEdmtEOV8tbW5ENm1qQlpydjd2V1Bhd3dFYmxuQVBDMERPTlZDR0hBai1SdUVDbw?oc=5",
+      "published_at": "2026-12-29T01:48:58+08:00",
+      "source": "虎扑体育网"
+    },
+    {
+      "tag": "英文原文",
+      "title": "Transfer rumors, news: Tottenham to sign Liverpool's Cody Gakpo?",
+      "url": "https://www.espn.com/soccer/story/_/id/50898888/transfer-rumors-news-real-madrid-barcelona-erling-haaland",
+      "published_at": "2026-12-29T04:53:57+08:00",
+      "source": "ESPN FC (EN)"
     },
     {
       "tag": "英文原文",
       "title": "'Common sense is just not used in this scenario' - Don on ref sidelining Joe Gomez | ESPN FC",
       "url": "https://www.espn.com/video/clip/_/id/50894970/common-sense-just-not-used-scenario-don-ref-sidelining-joe-gomez-espn-fc",
       "published_at": "2026-12-28T08:05:26+08:00",
-      "source": "ESPN FC (EN)"
-    },
-    {
-      "tag": "英文原文",
-      "title": "Hislop: The referee's whistle was blown too quickly in Liverpool fixture",
-      "url": "https://www.espn.com/video/clip/_/id/50887445/referee-whistle-was-blown-too-quickly-liverpool-fixture",
-      "published_at": "2026-12-27T07:59:42+08:00",
       "source": "ESPN FC (EN)"
     }
   ],
