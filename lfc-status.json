@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T02:21:20+08:00",
+  "updated_at": "2026-12-28T15:44:37+08:00",
   "source": "ESPN Soccer API + 懂球帝/虎扑/网易 + 英文外媒（自动抓取）",
   "team": {
     "name": "Liverpool",
@@ -562,14 +562,14 @@
     {
       "rank": 1,
       "team_zh": "阿森纳",
-      "played": 16,
+      "played": 17,
       "won": 11,
-      "drawn": 4,
+      "drawn": 5,
       "lost": 1,
-      "gf": 28,
-      "ga": 14,
+      "gf": 29,
+      "ga": 15,
       "gd": 14,
-      "points": 37
+      "points": 38
     },
     {
       "rank": 2,
@@ -714,13 +714,13 @@
     {
       "rank": 13,
       "team_zh": "诺丁汉森林",
-      "played": 16,
+      "played": 17,
       "won": 4,
       "drawn": 6,
-      "lost": 6,
+      "lost": 7,
       "gf": 17,
-      "ga": 21,
-      "gd": -4,
+      "ga": 23,
+      "gd": -6,
       "points": 18
     },
     {
@@ -761,6 +761,18 @@
     },
     {
       "rank": 17,
+      "team_zh": "曼联",
+      "played": 17,
+      "won": 3,
+      "drawn": 5,
+      "lost": 9,
+      "gf": 23,
+      "ga": 35,
+      "gd": -12,
+      "points": 14
+    },
+    {
+      "rank": 18,
       "team_zh": "富勒姆",
       "played": 17,
       "won": 2,
@@ -772,7 +784,19 @@
       "points": 13
     },
     {
-      "rank": 18,
+      "rank": 19,
+      "team_zh": "水晶宫",
+      "played": 17,
+      "won": 3,
+      "drawn": 4,
+      "lost": 10,
+      "gf": 23,
+      "ga": 39,
+      "gd": -16,
+      "points": 13
+    },
+    {
+      "rank": 20,
       "team_zh": "伊普斯维奇",
       "played": 17,
       "won": 3,
@@ -782,30 +806,6 @@
       "ga": 35,
       "gd": -17,
       "points": 13
-    },
-    {
-      "rank": 19,
-      "team_zh": "水晶宫",
-      "played": 16,
-      "won": 3,
-      "drawn": 3,
-      "lost": 10,
-      "gf": 22,
-      "ga": 38,
-      "gd": -16,
-      "points": 12
-    },
-    {
-      "rank": 20,
-      "team_zh": "曼联",
-      "played": 16,
-      "won": 2,
-      "drawn": 5,
-      "lost": 9,
-      "gf": 21,
-      "ga": 35,
-      "gd": -14,
-      "points": 11
     }
   ],
   "injuries": [
@@ -855,44 +855,44 @@
   "news": [
     {
       "tag": "赛前动态",
-      "title": "[流言板]利物浦青训前锋丹斯得到摩纳哥/马赛关注，权衡是否出国闯荡",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4Q1BuS3F1ZDZ4YmM4ZWl6UW1TekY0T1R2Ylo5TFNWemNSZzNFQTRMc2RZX2ZlOWdRYWtHRHlaRWtRVndMSkU4WVNrRTRSdw?oc=5",
-      "published_at": "2026-12-28T01:26:17+08:00",
-      "source": "虎扑体育网"
-    },
-    {
-      "tag": "官方公告",
-      "title": "[流言板]8球9助！利物浦官方晒海报祝贺维尔茨达成英超50场里程碑",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1uR0VHdU9zQXZMRURiUzBfcVpHbGtFMTAtcW5BT0pSdXZWcGR4TllkNkE4UlB2M2x2d0xPTk5qYjB3eEI2dFkwVDVJNA?oc=5",
-      "published_at": "2026-12-27T23:31:42+08:00",
+      "title": "罗马诺透露利物浦正在极力淡化关于威洛克的报道。",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1FSkhFZUxvUFRNckhZdlJURGJFVWg5S0RZc2F2RDVkTnNGVVJvUmZVSkU1eWFncDgwS1h4eG05RGRuVkZicElqSDNBWExHZw?oc=5",
+      "published_at": "2026-12-28T14:08:44+08:00",
       "source": "虎扑体育网"
     },
     {
       "tag": "赛前动态",
-      "title": "[流言] 利物浦向布莱顿询问明特，冬窗有意开启谈判",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1DeDdpR21VYm44RnBUd0x1NGVRWWNSZlJ5TzdtRmtzS3dmaUFqenMycm16TDM2UHhuY2JLZjAzUWpITEVvSUExTFVhNExjQQ?oc=5",
-      "published_at": "2026-12-28T00:42:09+08:00",
+      "title": "现在的利物浦需要索伯斯洛伊转变成赖斯这种中场类型而不是像贝林厄姆",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBWWm5fRlVwUGtwbkcyVEgxUENBd1dTdmphVFlqM2k3ZHZWalJEd3U3YnFQYkhRZTZrRlZQRHdsOVU4czlnTzQ5ZjQtNV9xdw?oc=5",
+      "published_at": "2026-12-28T15:06:26+08:00",
       "source": "虎扑体育网"
     },
     {
-      "tag": "官方公告",
-      "title": "[流言板]8球9助！利物浦官方晒海报祝贺维尔茨达成英超50场里程碑",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5FdmZ2LVB3ZHhuTm0wTHA4RFBiUTJ5WEZVYTlXNnFtbDRLT0luV0hVb25VTlhrYm5xSlZYWG91aW9YRkhSN3pUV1UxTjFJQQ?oc=5",
-      "published_at": "2026-12-27T23:30:57+08:00",
+      "tag": "赛前动态",
+      "title": "Boss魔咒塔子和利物浦都没逃过",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE45WXFydElLMUs3ZVd0SnlnS0YzS2s2TVJOdmZSWjNJOWpqR1JZNlZmdDEtejk1WF81eWlKWldCTVVuT3k4SmFiUmp0Unp0QQ?oc=5",
+      "published_at": "2026-12-28T15:17:39+08:00",
       "source": "虎扑体育网"
+    },
+    {
+      "tag": "赛前动态",
+      "title": "比伊萨克还坑！利物浦头号卧底彻底现形！伊劳拉该直接弃用",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVmZnNWdqcFpjdG5tRkVPMHFTRmF6Zjl5MnBQbUdSbVhqNUlKV0xXMnhjSFM3anVTOVR1RnhsZlE0VWgza2lZSUxXX09xdlRqV2lCUWtCRDJzaEFycjhObG55U05qdWg2enRIRlVJQ200YVU2SGxxN0Zqdkw5VmJNWDJB?oc=5",
+      "published_at": "2026-12-28T10:04:00+08:00",
+      "source": "网易新闻客户端"
+    },
+    {
+      "tag": "英文原文",
+      "title": "'Common sense is just not used in this scenario' - Don on ref sidelining Joe Gomez | ESPN FC",
+      "url": "https://www.espn.com/video/clip/_/id/50894970/common-sense-just-not-used-scenario-don-ref-sidelining-joe-gomez-espn-fc",
+      "published_at": "2026-12-28T08:05:26+08:00",
+      "source": "ESPN FC (EN)"
     },
     {
       "tag": "英文原文",
       "title": "Hislop: The referee's whistle was blown too quickly in Liverpool fixture",
       "url": "https://www.espn.com/video/clip/_/id/50887445/referee-whistle-was-blown-too-quickly-liverpool-fixture",
       "published_at": "2026-12-27T07:59:42+08:00",
-      "source": "ESPN FC (EN)"
-    },
-    {
-      "tag": "英文原文",
-      "title": "No beef with Frank Lampard over '05 ankle break in Chelsea - Liverpool clash - Xabi Alonso",
-      "url": "https://www.espn.com/soccer/story/_/id/50886875/xabi-alonso-frank-lampard-chelsea-liverpool",
-      "published_at": "2026-12-27T06:58:22+08:00",
       "source": "ESPN FC (EN)"
     }
   ],
