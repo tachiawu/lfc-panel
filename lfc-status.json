@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T15:53:57+08:00",
+  "updated_at": "2026-12-30T04:37:45+08:00",
   "source": "ESPN Soccer API + 懂球帝/虎扑/网易 + 英文外媒（自动抓取）",
   "team": {
     "name": "Liverpool",
@@ -854,17 +854,45 @@
   ],
   "news": [
     {
+      "tag": "赛前动态",
+      "title": "雅克松本赛季23场斩13球，但此前4次对阵利物浦仅攻入1球",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Ra3dEWFU1YTRKT2s5TXc2c054TEdiNFFPT2NxMklrZlMwRE1HallKemhZZEdtdDVlMVZianAyV1RVUFFBUy1PSk16TmEwQXBCekZIZmxmLVhpZ1ls?oc=5",
+      "published_at": "2026-12-30T03:08:00+08:00",
+      "source": "网易新闻客户端"
+    },
+    {
+      "tag": "赛前动态",
+      "title": "[流言板]科纳特：离开利物浦原因非球迷想那样，想在皇马成最佳中卫",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBIeTVZbmNKbEltRWtNQi13WXRfOWlFT1BHNExvT0tFc0c4UXVyZDNKem1EYkFGU0FiNG9hS01xemVxTXYxbGV3cnJTdw?oc=5",
+      "published_at": "2026-12-29T19:59:53+08:00",
+      "source": "虎扑"
+    },
+    {
+      "tag": "伤停动态",
+      "title": "赛前声音：利物浦主帅确认一将停赛，维拉主帅称两将赛前定",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12SHNsOEl5dURIN2w2UEtpNVhRVWZrdGtWYnJsNUg1eFp2czNtazZGTzFTWEZmN0FVeDVwcHdsNFhBaUtwaUVPajdnRHVTdmp6ME1GMUtOQW1HSkdi?oc=5",
+      "published_at": "2026-12-30T01:33:00+08:00",
+      "source": "网易新闻客户端"
+    },
+    {
+      "tag": "赛前动态",
+      "title": "赛事科普：维拉7.1射进1球，利物浦10.9射进1球",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oZXVvc1VHdXdkeWlhUHZ0Um5IWlZTWVpUWGhoVUhQdmVhLWR0T2J5dWtIb3RlaHFEVU1xM2dkZWtheXF3OURGRjA5Q3pMY2Z0cFIyNkUxYWZTNkli?oc=5",
+      "published_at": "2026-12-30T01:22:00+08:00",
+      "source": "网易新闻客户端"
+    },
+    {
       "tag": "英文原文",
-      "title": "Transfer rumors, news: Tottenham to sign Liverpool's Cody Gakpo?",
-      "url": "https://www.espn.com/soccer/story/_/id/50898888/transfer-rumors-news-real-madrid-barcelona-erling-haaland",
-      "published_at": "2026-12-29T04:53:57+08:00",
+      "title": "Ibrahima Konaté: Circumstances around Liverpool exit 'not what fans think'",
+      "url": "https://www.espn.com/soccer/story/_/id/50911559/ibrahima-konate-liverpool-exit-real-madrid",
+      "published_at": "2026-12-30T03:41:59+08:00",
       "source": "ESPN FC (EN)"
     },
     {
       "tag": "英文原文",
-      "title": "'Common sense is just not used in this scenario' - Don on ref sidelining Joe Gomez | ESPN FC",
-      "url": "https://www.espn.com/video/clip/_/id/50894970/common-sense-just-not-used-scenario-don-ref-sidelining-joe-gomez-espn-fc",
-      "published_at": "2026-12-28T08:05:26+08:00",
+      "title": "Andoni Iraola still unsure of availability of key players for Aston Villa clash",
+      "url": "https://www.espn.com/soccer/story/_/id/50910487/liverpool-andoni-iraola-aston-villa-team-news-injuries",
+      "published_at": "2026-12-30T01:34:12+08:00",
       "source": "ESPN FC (EN)"
     }
   ],
