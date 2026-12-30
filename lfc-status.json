@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T15:38:04+08:00",
+  "updated_at": "2026-12-31T04:03:48+08:00",
   "source": "ESPN Soccer API + 懂球帝/虎扑/网易 + 英文外媒（自动抓取）",
   "team": {
     "name": "Liverpool",
@@ -855,44 +855,44 @@
   "news": [
     {
       "tag": "赛前动态",
-      "title": "3500万欧新星遭雪藏！利物浦无意调整租借计划",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOUFYN05GWGt2RF9xTTVfYUd6azdqMGJUR3RyZlhkSGFJS2ctdkxEVk5Wc1lWbXhNU2g4bGJSdDJfTVZhMnlrWGMza1hUMzBFOGVFWGJzWHZMNnBSVHozbXpZMDhCTDlxZU1yQUZLbGc3YVdxbENmcDNzM0VHMXpZV2lB?oc=5",
-      "published_at": "2026-12-30T13:44:00+08:00",
+      "title": "利物浦客战维拉：维尔茨、阿劳霍首发，齐米卡斯、巴尔科拉出战",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOXZpbkhaeEVOYkIzbnFHc0hUQTJ1MDUza21BeVhXSk00YmJMVEpGYS0za0FzZ045dng5T09TSC1KdGN1c1hIdGxTbWpEcTEzS2pMbkhXUG9nTXdVWnhjX0xRMTNvU1FjbnVlNFNBLWdxTlZTZnA2dUY5c3pON0YxbVVR?oc=5",
+      "published_at": "2026-12-31T03:13:00+08:00",
       "source": "网易新闻客户端"
     },
     {
       "tag": "赛前动态",
-      "title": "【英超热线】阿斯顿维拉VS利物浦",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8wNUtvM1VvaGtwdVlja25ITTktOXlpOXJmdTlJMld3cDB2cUU2cnlyN2JRd1FydWQ0cTJDR1dnZFBhV3MxZWFwNUtYU0hGZw?oc=5",
-      "published_at": "2026-12-30T12:32:09+08:00",
+      "title": "这是今日首发。",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGSTlKQ1lpUXJPRGt5S3REMkRKbHk3QVNzOWZhQlFybS03c1ZvMjJtWklnZFFsaWxLaUFqRGFVTDBXdEhrOEdHeGxxUmRTUQ?oc=5",
+      "published_at": "2026-12-31T03:25:58+08:00",
       "source": "虎扑体育网"
     },
     {
       "tag": "赛前动态",
-      "title": "邮报：利物浦4场81射仅4-国际足球-国际足球资讯-虎扑社区",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE10S2VFbWtGTjN0SG5oN2RtTWhxNkxacVVtanJvUTZxdi10MTNfLUZzTVRlZjBGY1pSZl9GX2pxdlFqYjJkQzNzeTBLTkxzUQ?oc=5",
-      "published_at": "2026-12-30T10:13:07+08:00",
+      "title": "[流言板]伊萨克近8场0球！维尔茨力挺前者：他和我适配，喜欢搭档他",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1QeWVsRGlWeHRIcFd6Zm1DM2l4RWwzNmZhazBLWWhuWmZJSnl6YnZ2am1NVkZHbWk5QThRODZpcUN4b1ZybE5tVndHWV9JUQ?oc=5",
+      "published_at": "2026-12-31T00:06:18+08:00",
       "source": "虎扑体育网"
     },
     {
-      "tag": "官方公告",
-      "title": "麦卡不续约，本质还是身体素质，且上限已达",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zZXVRSVFMNU1PSU01bDJXamNwcWs1dl9rWExhZkl1cTItUU10OWlLekxObTdWcWhNQ3BUd2lTV3ZoaTY1QVFjUjZZcXQ1Zw?oc=5",
-      "published_at": "2026-12-30T12:16:09+08:00",
+      "tag": "赛前动态",
+      "title": "[流言板]麦卡：利物浦球迷理应开心，但我并不乐意见到曼联如此落魄",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9jR3B4VlBBdzBJNlV0VVhwVDRiV2UtOEVidEc1MnJPQlRfRFhIaDl3MnQxajNlc19jZnhmNmd1TkhCSE5jZEJjZEFhYy1hZw?oc=5",
+      "published_at": "2026-12-30T19:59:41+08:00",
       "source": "虎扑体育网"
     },
     {
       "tag": "英文原文",
-      "title": "Ibrahima Konaté: Circumstances around Liverpool exit 'not what fans think'",
-      "url": "https://www.espn.com/soccer/story/_/id/50911559/ibrahima-konate-liverpool-exit-real-madrid",
-      "published_at": "2026-12-30T03:41:59+08:00",
+      "title": "Premier League live updates: Man United lead Sunderland, Fulham host Arsenal",
+      "url": "https://www.espn.com/soccer/story/_/id/50902353/premier-league-live-updates-manchester-united-arsenal",
+      "published_at": "2026-12-31T03:50:06+08:00",
       "source": "ESPN FC (EN)"
     },
     {
       "tag": "英文原文",
-      "title": "Andoni Iraola still unsure of availability of key players for Aston Villa clash",
-      "url": "https://www.espn.com/soccer/story/_/id/50910487/liverpool-andoni-iraola-aston-villa-team-news-injuries",
-      "published_at": "2026-12-30T01:34:12+08:00",
+      "title": "Aston Villa vs. Liverpool LIVE: Premier League score, updates and commentary",
+      "url": "https://www.espn.com/soccer/story/_/id/50920614/aston-villa-liverpool-live-premier-league-updates",
+      "published_at": "2026-12-31T02:42:30+08:00",
       "source": "ESPN FC (EN)"
     }
   ],
