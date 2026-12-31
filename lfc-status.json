@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T15:42:10+08:00",
+  "updated_at": "2027-01-01T04:25:12+08:00",
   "source": "ESPN Soccer API + 懂球帝/虎扑/网易 + 英文外媒（自动抓取）",
   "team": {
     "name": "Liverpool",
@@ -858,44 +858,44 @@
   "news": [
     {
       "tag": "赛前动态",
-      "title": "英超神剧本！利物浦让二追五，埃梅里场边看呆",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcG91SW5qTGdKOWFwVzNNazZkNF9fVGhYTXV4NWZIRFNUaDJ6dGdmQWFGeUFQamJqRlhvSGRtSHdyVi1wNUgxb2F6WGhrcmpXSzhaeU5IdlQtYl9jc2VQV19SanBUMDZMTERXcjRCeExmZUc3ZUJsa1AtYmxPUDdKQ2NB?oc=5",
-      "published_at": "2026-12-31T14:56:00+08:00",
-      "source": "网易新闻客户端"
+      "title": "[流言板]14场英超仅1球5助，跟队：利物浦希望巴尔科拉能贡献更多",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE84R19aTzJqWUxFU0NpcEs5ZUEwc0ZsTm5ndHgyaTN0el9oZXB5ZTd5YnNyRWI0UmNYV19CejE1WkQ4V3JpX3FCQ0poUQ?oc=5",
+      "published_at": "2027-01-01T02:03:24+08:00",
+      "source": "虎扑体育网"
     },
     {
       "tag": "赛前动态",
-      "title": "英超年终大战：阿森纳逆转创纪录，曼联两连胜，利物浦五球翻盘",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYXpiQ1RCODlYUGMxbTh5MDI0MGNUU3JBX2c2MnVOVmRmX3pueklsa2ZJM0dIWVlNM09jMkZWUkNndXY4R2hpVkFTZUNaQUR1SUV0MjBXR3BKNzY2OVVGVVB3b0NvX2JCUUZ5b25DLUJNcDliZlZFNGdWZjFZdElOS3lR?oc=5",
-      "published_at": "2026-12-31T14:56:00+08:00",
-      "source": "网易新闻客户端"
+      "title": "[流言板]跟队：利物浦不排除重新求购明特；左后卫有意巴尔德和A费",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1yWlNFRmxHOUhhMVlLWGRzZnVKaURTT3lxWlZmNXBta1BGckswLUNiSThXUkNDUzlDRzlmSGxob01UY3ZZaTU1YTh1TFVkZw?oc=5",
+      "published_at": "2027-01-01T02:13:01+08:00",
+      "source": "虎扑体育网"
     },
     {
       "tag": "赛前动态",
-      "title": "半程冠军！寂寞的阿森纳，找不到对手，利物浦争冠还差一口气",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmSjJRQm50R2pEZXBDRFcxZlRNY1BOZURCcU90UEw1MGpjelQyeWxZNXN3dURoQi1iMGRLYlBBdlUxUGQ4Nms1ekZtWktiWVh4anNjTmVEeVFQMXFW?oc=5",
-      "published_at": "2026-12-31T11:42:00+08:00",
-      "source": "网易新闻客户端"
+      "title": "【Tifo足球频道】利物浦大胜维拉，曼联再捷，利兹联冲欧冠？",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5RWU5hcng0amtRYU5VOWExMjR5emNKWGtZSVRzc1JBOVVVQWxJQ2RyclFRQ0pzNmJNSWh2V091THJodlg2dy1LaHJnc3dMQQ?oc=5",
+      "published_at": "2027-01-01T02:32:09+08:00",
+      "source": "虎扑体育网"
     },
     {
-      "tag": "伤停动态",
-      "title": "利物浦让2追5逆转维拉，真只是靠一张红牌救的场吗？",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRWRKWE9GZVd0ZE54Q0N5eVVVTmlqRldXN1JqOHR4LWN0RHNCX2xyaDNJOVB1NDhPOE16eTFxbW91Z0F5Uk5YNjBOUklpOXR5ZHpSM1BlLXRxNEE0LWdOal81S054OWpZa205SDF5bHV6Nm9WYVdGckhKbUxGRkozLUV3?oc=5",
-      "published_at": "2026-12-31T12:10:00+08:00",
-      "source": "网易新闻客户端"
+      "tag": "赛前动态",
+      "title": "新年快乐1月1日今日球星，利物浦旧将，乔恩·弗拉纳根34岁生日",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9BcVIwVWk0bVZRYmZfNW5rNG1YOVdUR1NlVzg2aE1rQVBZaVhMdEFvT3p5SU93LXBkTW8wTS1LNFBhaEhFNUlSLVZ2Q3daUQ?oc=5",
+      "published_at": "2027-01-01T02:49:11+08:00",
+      "source": "虎扑体育网"
+    },
+    {
+      "tag": "英文原文",
+      "title": "Federico Chiesa: 'Professionalism' key to instant Liverpool goalscoring touch",
+      "url": "https://www.espn.com/soccer/story/_/id/50928925/federico-chiesa-liverpool-aston-villa",
+      "published_at": "2026-12-31T21:48:18+08:00",
+      "source": "ESPN FC (EN)"
     },
     {
       "tag": "英文原文",
       "title": "Liverpool's forgotten man Federico Chiesa delivers when it matters most",
       "url": "https://www.espn.com/soccer/story/_/id/50924347/federico-chiesa-liverpool-premier-league",
       "published_at": "2026-12-31T08:31:36+08:00",
-      "source": "ESPN FC (EN)"
-    },
-    {
-      "tag": "英文原文",
-      "title": "Federico Chiesa provides 'energy' for Liverpool's historic comeback win at Villa",
-      "url": "https://www.espn.com/soccer/story/_/id/50924166/liverpool-aston-villa-federico-chiesa-andoni-iraola",
-      "published_at": "2026-12-31T08:40:26+08:00",
       "source": "ESPN FC (EN)"
     }
   ],
