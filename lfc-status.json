@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T15:52:37+08:00",
+  "updated_at": "2027-01-02T04:40:57+08:00",
   "source": "ESPN Soccer API + 懂球帝/虎扑/网易 + 英文外媒（自动抓取）",
   "team": {
     "name": "Liverpool",
@@ -857,45 +857,17 @@
   ],
   "news": [
     {
-      "tag": "赛前动态",
-      "title": "英超半程冲刺：阿森纳甩开曼城6分，利物浦回暖",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUmh0YklBTUcwNFNaUnJYVFo4Qmg3OXRXYlRMYjdoUFNpRnZUbGNCaG1rNWRwWDMwTnFsdWtBR25qdkRJYkVDTmh3bkJqQUx1RXhhbGo1cnVFdE9iNHJGSUtGVTF1aU5PRVdOQWdUME92V09GanNaWE9WTHJGUURQbnV3?oc=5",
-      "published_at": "2027-01-01T13:03:00+08:00",
-      "source": "网易新闻客户端"
-    },
-    {
-      "tag": "官方公告",
-      "title": "[流言板]罗马诺：阿利松渴望与利物浦续约，若他自由身离队多队有意",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0REZBanFQMG1Sc05TWDNmV2pYcGN1amdnc1VoSHg1MEhUS2NWYV9ielhZbFRncXhxNGpYQlhzYVIwRnc4SmY0emtXaw?oc=5",
-      "published_at": "2027-01-01T10:47:42+08:00",
-      "source": "虎扑体育网"
-    },
-    {
-      "tag": "赛前动态",
-      "title": "媲美萨拉赫马内！伊劳拉挖出利物浦王牌组合，两大巨星却持续低迷",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPX2hmamRha3cxY0Z6ckdoYnItV0RJT1lreVZXWmE0ZUhMODFVRlE2MHByYVp2RGlRaTREWTNoMEJ3WEtEOUlvRVBVdlFGMUMwOE82UDFsb2tid1RhMWpjc3c5dFh2M3hxOWNSWi1iYWxwaXVZSzhXSk5lQ3ZmMHF1SER3?oc=5",
-      "published_at": "2027-01-01T10:21:00+08:00",
-      "source": "网易新闻客户端"
-    },
-    {
-      "tag": "赛前动态",
-      "title": "[流言板]14场英超仅1球5助，跟队：利物浦希望巴尔科拉能贡献更多",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzZ1JwRWhGd3VlUW5vZ1FuRlNpNV9tQ2g3LVpIdHAwdDJnUHQzUGdRSnRKWmEyNDlwZnNJeGU5RFhVTFpoay1XTTJoLWxZZw?oc=5",
-      "published_at": "2027-01-01T02:33:19+08:00",
-      "source": "虎扑体育网"
-    },
-    {
       "tag": "英文原文",
-      "title": "Federico Chiesa: 'Professionalism' key to instant Liverpool goalscoring touch",
-      "url": "https://www.espn.com/soccer/story/_/id/50928925/federico-chiesa-liverpool-aston-villa",
-      "published_at": "2026-12-31T21:48:18+08:00",
+      "title": "Iraola rules Van Dijk out of Liverpool's clash with Coventry",
+      "url": "https://www.espn.com/video/clip/_/id/50938330/iraola-rules-van-dijk-liverpool-clash-coventry",
+      "published_at": "2027-01-01T23:32:05+08:00",
       "source": "ESPN FC (EN)"
     },
     {
       "tag": "英文原文",
-      "title": "Liverpool's forgotten man Federico Chiesa delivers when it matters most",
-      "url": "https://www.espn.com/soccer/story/_/id/50924347/federico-chiesa-liverpool-premier-league",
-      "published_at": "2026-12-31T08:31:36+08:00",
+      "title": "Federico Chiesa could leave Liverpool despite goal - Andoni Iraola",
+      "url": "https://www.espn.com/soccer/story/_/id/50937712/federico-chiesa-liverpool-leave",
+      "published_at": "2027-01-01T21:31:04+08:00",
       "source": "ESPN FC (EN)"
     }
   ],
