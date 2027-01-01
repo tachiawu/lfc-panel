@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T04:25:12+08:00",
+  "updated_at": "2027-01-01T15:52:37+08:00",
   "source": "ESPN Soccer API + 懂球帝/虎扑/网易 + 英文外媒（自动抓取）",
   "team": {
     "name": "Liverpool",
@@ -858,30 +858,30 @@
   "news": [
     {
       "tag": "赛前动态",
+      "title": "英超半程冲刺：阿森纳甩开曼城6分，利物浦回暖",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUmh0YklBTUcwNFNaUnJYVFo4Qmg3OXRXYlRMYjdoUFNpRnZUbGNCaG1rNWRwWDMwTnFsdWtBR25qdkRJYkVDTmh3bkJqQUx1RXhhbGo1cnVFdE9iNHJGSUtGVTF1aU5PRVdOQWdUME92V09GanNaWE9WTHJGUURQbnV3?oc=5",
+      "published_at": "2027-01-01T13:03:00+08:00",
+      "source": "网易新闻客户端"
+    },
+    {
+      "tag": "官方公告",
+      "title": "[流言板]罗马诺：阿利松渴望与利物浦续约，若他自由身离队多队有意",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0REZBanFQMG1Sc05TWDNmV2pYcGN1amdnc1VoSHg1MEhUS2NWYV9ielhZbFRncXhxNGpYQlhzYVIwRnc4SmY0emtXaw?oc=5",
+      "published_at": "2027-01-01T10:47:42+08:00",
+      "source": "虎扑体育网"
+    },
+    {
+      "tag": "赛前动态",
+      "title": "媲美萨拉赫马内！伊劳拉挖出利物浦王牌组合，两大巨星却持续低迷",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPX2hmamRha3cxY0Z6ckdoYnItV0RJT1lreVZXWmE0ZUhMODFVRlE2MHByYVp2RGlRaTREWTNoMEJ3WEtEOUlvRVBVdlFGMUMwOE82UDFsb2tid1RhMWpjc3c5dFh2M3hxOWNSWi1iYWxwaXVZSzhXSk5lQ3ZmMHF1SER3?oc=5",
+      "published_at": "2027-01-01T10:21:00+08:00",
+      "source": "网易新闻客户端"
+    },
+    {
+      "tag": "赛前动态",
       "title": "[流言板]14场英超仅1球5助，跟队：利物浦希望巴尔科拉能贡献更多",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE84R19aTzJqWUxFU0NpcEs5ZUEwc0ZsTm5ndHgyaTN0el9oZXB5ZTd5YnNyRWI0UmNYV19CejE1WkQ4V3JpX3FCQ0poUQ?oc=5",
-      "published_at": "2027-01-01T02:03:24+08:00",
-      "source": "虎扑体育网"
-    },
-    {
-      "tag": "赛前动态",
-      "title": "[流言板]跟队：利物浦不排除重新求购明特；左后卫有意巴尔德和A费",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1yWlNFRmxHOUhhMVlLWGRzZnVKaURTT3lxWlZmNXBta1BGckswLUNiSThXUkNDUzlDRzlmSGxob01UY3ZZaTU1YTh1TFVkZw?oc=5",
-      "published_at": "2027-01-01T02:13:01+08:00",
-      "source": "虎扑体育网"
-    },
-    {
-      "tag": "赛前动态",
-      "title": "【Tifo足球频道】利物浦大胜维拉，曼联再捷，利兹联冲欧冠？",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5RWU5hcng0amtRYU5VOWExMjR5emNKWGtZSVRzc1JBOVVVQWxJQ2RyclFRQ0pzNmJNSWh2V091THJodlg2dy1LaHJnc3dMQQ?oc=5",
-      "published_at": "2027-01-01T02:32:09+08:00",
-      "source": "虎扑体育网"
-    },
-    {
-      "tag": "赛前动态",
-      "title": "新年快乐1月1日今日球星，利物浦旧将，乔恩·弗拉纳根34岁生日",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9BcVIwVWk0bVZRYmZfNW5rNG1YOVdUR1NlVzg2aE1rQVBZaVhMdEFvT3p5SU93LXBkTW8wTS1LNFBhaEhFNUlSLVZ2Q3daUQ?oc=5",
-      "published_at": "2027-01-01T02:49:11+08:00",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzZ1JwRWhGd3VlUW5vZ1FuRlNpNV9tQ2g3LVpIdHAwdDJnUHQzUGdRSnRKWmEyNDlwZnNJeGU5RFhVTFpoay1XTTJoLWxZZw?oc=5",
+      "published_at": "2027-01-01T02:33:19+08:00",
       "source": "虎扑体育网"
     },
     {
