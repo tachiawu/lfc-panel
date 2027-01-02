@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02T04:40:57+08:00",
+  "updated_at": "2027-01-02T15:30:33+08:00",
   "source": "ESPN Soccer API + 懂球帝/虎扑/网易 + 英文外媒（自动抓取）",
   "team": {
     "name": "Liverpool",
@@ -600,6 +600,18 @@
     },
     {
       "rank": 4,
+      "team_zh": "利兹联",
+      "played": 19,
+      "won": 9,
+      "drawn": 6,
+      "lost": 4,
+      "gf": 30,
+      "ga": 15,
+      "gd": 15,
+      "points": 33
+    },
+    {
+      "rank": 5,
       "team_zh": "利物浦",
       "played": 18,
       "won": 9,
@@ -617,18 +629,6 @@
         "W"
       ],
       "last_result": "胜 5-2 阿斯顿维拉"
-    },
-    {
-      "rank": 5,
-      "team_zh": "利兹联",
-      "played": 18,
-      "won": 8,
-      "drawn": 6,
-      "lost": 4,
-      "gf": 27,
-      "ga": 14,
-      "gd": 13,
-      "points": 30
     },
     {
       "rank": 6,
@@ -729,13 +729,13 @@
     {
       "rank": 14,
       "team_zh": "埃弗顿",
-      "played": 18,
+      "played": 19,
       "won": 4,
       "drawn": 7,
-      "lost": 7,
-      "gf": 18,
-      "ga": 25,
-      "gd": -7,
+      "lost": 8,
+      "gf": 19,
+      "ga": 28,
+      "gd": -9,
       "points": 19
     },
     {
@@ -856,6 +856,34 @@
     }
   ],
   "news": [
+    {
+      "tag": "赛前动态",
+      "title": "说点什么好呢？",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5YbmJZblZWeHpTVldjOEpBLWp4eUhWRlpxWmpydXRHTHlxNFhmZll2di1ZTEIzWEpDWnJLVnRBcjEyNXhySE4wT3MzemtvUQ?oc=5",
+      "published_at": "2027-01-02T13:03:02+08:00",
+      "source": "虎扑体育网"
+    },
+    {
+      "tag": "赛前动态",
+      "title": "预测利物浦vs考文垂，有偿",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5tLTg5YXlDVGRRa3dHU25nT0NtbDVFcndkam42eTRqU2hDTzlMZ3B5bmo5OVpxVkhUMkZvd3VwS0o1OGMtb2F1S1l1WUdqUQ?oc=5",
+      "published_at": "2027-01-02T15:12:12+08:00",
+      "source": "虎扑体育网"
+    },
+    {
+      "tag": "赛前动态",
+      "title": "人物志：利物浦主帅伊劳拉，改打直接踢法带队五场不败",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZXpDMWk1cnhmY18tNFNUM0YtOElGZmMwUk1ZUjFnTXVScFdoSXp3WHA3SVNhZXdHVm9NZ181RlMxX2tIcjZMU3ZaclYtWjExdU5Td0JpcXpHRE5rS2JIUm02LUszOTVtalFqRER6cTdLVUJ5d29RVGV5cjIyMmpoMGl3?oc=5",
+      "published_at": "2027-01-02T01:55:00+08:00",
+      "source": "网易新闻客户端"
+    },
+    {
+      "tag": "赛前动态",
+      "title": "【英超热线】利物浦VS考文垂",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BSHdoSHpURzdqamhEWnlLdkl2c1FxODBTZHl6QkRreTZrTml5RVlMQ1RrRDhwOER4SThoeldadk9JODFqQ3JuT0QxdGNpUQ?oc=5",
+      "published_at": "2027-01-02T09:28:53+08:00",
+      "source": "虎扑体育网"
+    },
     {
       "tag": "英文原文",
       "title": "Iraola rules Van Dijk out of Liverpool's clash with Coventry",
